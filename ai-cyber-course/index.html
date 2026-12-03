@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business Analytics with AI &amp; Enterprise Cybersecurity | Chenhao Zhou</title>
+  <meta name="description" content="Open-source course design and interactive online class sessions for Business Analytics with AI and Enterprise Cybersecurity by Chenhao Zhou.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="topnav" aria-label="Primary site navigation">
+  <div class="topnav-inner">
+    <a href="../index.html" class="topnav-brand">
+      <img src="../images/profile.jpg" alt="Chenhao Zhou">
+      <span>Chenhao Zhou</span>
+    </a>
+    <div class="topnav-links">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../teaching.html" class="active">Teaching</a>
+      <a href="../cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="hero-kicker">Open Course &amp; Interactive Online Class Portal</p>
+    <h1>Business Analytics with AI &amp; Enterprise Cybersecurity</h1>
+    <p class="hero-lead">
+      A hands-on, open-source curriculum that trains business and analytics students to build AI-assisted data pipelines while auditing access control, cost-sensitive threat detection, multi-site data privacy, and agentic AI governance.
+    </p>
+    <div class="hero-actions">
+      <a href="session1_sql_ai_security.html" class="btn btn-primary">Launch Session 1 Sample Class</a>
+      <a href="https://colab.research.google.com/github/chenhaozhou1996/chenhaozhou1996.github.io/blob/main/ai-cyber-course/notebooks/Session1_Secure_AI_Analytics_Lab.ipynb" target="_blank" rel="noopener" class="btn btn-secondary-hero">Open Session 1 in Google Colab</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-layout">
+  <aside class="sidebar" aria-label="Course navigation">
+    <div class="sb-group">
+      <div class="sb-heading">Course Portal</div>
+      <ul class="sb-nav">
+        <li><a href="index.html" class="active">Course Overview</a></li>
+        <li><a href="#schedule">15-Week &amp; 8-Week Formats</a></li>
+        <li><a href="#sessions">Interactive Class Sessions</a></li>
+        <li><a href="#engagement">Three-Route Engagement</a></li>
+        <li><a href="#stack">Open-Source Teaching Stack</a></li>
+      </ul>
+    </div>
+
+    <div class="sb-group">
+      <div class="sb-heading">Live Sample Sessions</div>
+      <ul class="sb-nav">
+        <li><a href="session1_sql_ai_security.html">Unit 1: SQL &amp; AI Auditing</a></li>
+        <li><a href="session2_ml_cyber_anomaly.html">Unit 2: ML Cyber Triage</a></li>
+        <li><a href="session3_federated_privacy_governance.html">Unit 3: Federated Privacy &amp; Governance</a></li>
+      </ul>
+    </div>
+
+    <div class="sb-callout">
+      <strong>Zero-cost classroom design.</strong> Every lab runs in the browser or Google Colab using open standards (NIST CSF 2.0, NIST AI RMF 1.0, OWASP LLM Top 10) and open-source Python and SQL libraries.
+    </div>
+  </aside>
+
+  <main class="main-col">
+    <section class="content-section prose" aria-labelledby="overview-heading">
+      <h2 id="overview-heading" class="section-heading">Why combine business analytics, AI, and cybersecurity?</h2>
+      <p>
+        Modern business analysts rarely write code in isolation. They prompt language models to draft SQL against production warehouses, train anomaly detectors on imbalanced operational logs, and deploy AI assistants that query sensitive customer or patient records. Treating analytics and cybersecurity as separate silos leaves organizations exposed to data leakage, silent metric corruption, and miscalibrated alert systems.
+      </p>
+      <p>
+        This course bridges both domains from day one. Rather than presenting abstract security checklists, every class session pairs a realistic business decision problem with an interactive browser workbench and a runnable Google Colab lab. Students learn to treat AI outputs as unverified drafts that must pass relational, statistical, and governance checks before touching enterprise data.
+      </p>
+    </section>
+
+    <section id="schedule" class="content-section" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading" class="section-heading">Adaptive course schedule: 15-week vs. 8-week delivery</h2>
+      <p class="section-sub">
+        The curriculum is modular so the same core competencies serve full-time undergraduate and MBA cohorts over a standard 15-week semester, as well as working professionals and evening graduate cohorts in an accelerated 8-week online or hybrid format.
+      </p>
+
+      <div class="toggle-bar" role="group" aria-label="Course schedule format">
+        <button type="button" class="toggle-btn active" id="btn-15w" aria-pressed="true">15-Week Format (UG / Full-Time MBA)</button>
+        <button type="button" class="toggle-btn" id="btn-8w" aria-pressed="false">8-Week Accelerated (Evening / Online Graduate)</button>
+      </div>
+
+      <div class="rule-box" id="schedule-note">
+        <h3>15-Week Cohort Pacing</h3>
+        <p>Designed for mixed-background undergraduate, transfer, and full-time MBA cohorts. Early weeks build relational SQL and Python fluency alongside NIST CSF 2.0 governance, reserving dedicated lab sessions for scaffolded debugging and team capstone reviews.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Timeline</th>
+              <th>Module &amp; Core Focus</th>
+              <th>Interactive Lab / Deliverable</th>
+              <th>Standards &amp; Tools</th>
+            </tr>
+          </thead>
+          <tbody id="schedule-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="sessions" class="content-section" aria-labelledby="sessions-heading">
+      <h2 id="sessions-heading" class="section-heading">Live interactive online class sessions</h2>
+      <p class="section-sub">
+        Each unit below is a self-contained sample online class with a concise concept brief, a runnable in-browser simulator, a three-route lab selector, and an instant diagnostic concept check.
+      </p>
+
+      <div class="unit-list">
+        <article class="unit-card flagship">
+          <div>
+            <div class="unit-label">Unit 1 · Flagship Sample Online Class</div>
+            <h3>When AI Writes the Query: Relational Access Control, SQL Injection &amp; Data Auditing</h3>
+            <p>
+              Diagnose three operational failures when analysts paste AI-generated SQL into enterprise workflows: unparameterized SQL injection, over-privileged <code>SELECT *</code> queries exposing PII/HIPAA fields, and silent join fan-out. Includes a live 3-scenario SQL audit workbench and a runnable Google Colab notebook.
+            </p>
+            <div class="unit-meta">
+              <span class="tag tag-teal">In-Browser SQL Workbench</span>
+              <span class="tag tag-teal">Google Colab Notebook</span>
+              <span class="tag">OWASP SQLi</span>
+              <span class="tag">NIST CSF 2.0 PR.AA</span>
+            </div>
+          </div>
+          <div>
+            <a href="session1_sql_ai_security.html" class="btn btn-primary">Open Session 1</a>
+          </div>
+        </article>
+
+        <article class="unit-card">
+          <div>
+            <div class="unit-label">Unit 2 · Applied Machine Learning &amp; Security Operations</div>
+            <h3>Applied Machine Learning for Fraud, Intrusion &amp; Cost-Sensitive Triage</h3>
+            <p>
+              Move beyond accuracy on imbalanced threat logs. Use the live Decision-Threshold and Asymmetric Cost Simulator to balance missed breach costs, false-alarm disruption, and finite analyst triage capacity, backed by Scikit-learn <code>IsolationForest</code> and gradient boosting pipelines.
+            </p>
+            <div class="unit-meta">
+              <span class="tag">Live Cost-Curve SVG Simulator</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Analyst Queue Triage</span>
+            </div>
+          </div>
+          <div>
+            <a href="session2_ml_cyber_anomaly.html" class="btn btn-navy">Open Session 2</a>
+          </div>
+        </article>
+
+        <article class="unit-card">
+          <div>
+            <div class="unit-label">Unit 3 · Multi-Site Privacy &amp; Enterprise AI Risk</div>
+            <h3>Privacy-Preserving Analytics, Federated Learning &amp; Agentic AI Governance</h3>
+            <p>
+              Compare centralized data pooling against multi-site federated learning with differential privacy (&varepsilon;) across hospitals and enterprises, then audit an agentic AI workflow against prompt injection and over-scoped tool permissions.
+            </p>
+            <div class="unit-meta">
+              <span class="tag">Federated + DP Simulator</span>
+              <span class="tag">Flower (flwr)</span>
+              <span class="tag">OWASP LLM Top 10</span>
+              <span class="tag">NIST AI RMF 1.0</span>
+            </div>
+          </div>
+          <div>
+            <a href="session3_federated_privacy_governance.html" class="btn btn-navy">Open Session 3</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="engagement" class="content-section" aria-labelledby="engagement-heading">
+      <h2 id="engagement-heading" class="section-heading">Three-route student engagement &amp; AI verification rule</h2>
+      <p class="section-sub">
+        Business and analytics classrooms bring together transfer students encountering SQL for the first time alongside working IT and finance professionals. Every lab offers three structured entry routes that converge on the same conceptual mastery standard.
+      </p>
+
+      <div class="routes-grid">
+        <div class="route-panel">
+          <h3>Foundation Route</h3>
+          <div class="route-sub">Guided scaffold &amp; pre-filled Colab</div>
+          <p>
+            Designed for learners building foundational coding fluency. Students run pre-structured notebooks, modify specific security parameters (e.g., masked views or alert thresholds), and interpret audit outputs in business terms.
+          </p>
+        </div>
+        <div class="route-panel">
+          <h3>Core Route</h3>
+          <div class="route-sub">End-to-end pipeline implementation</div>
+          <p>
+            Designed for the main cohort. Students write parameterized SQL queries, implement least-privilege database views, calibrate cost-sensitive ML classifiers, and verify row-count invariants from scratch.
+          </p>
+        </div>
+        <div class="route-panel">
+          <h3>Extension Route</h3>
+          <div class="route-sub">Adversarial &amp; sensitivity audit</div>
+          <p>
+            Designed for experienced analysts and technical graduate students. Students red-team their own pipelines with edge-case payloads, stress-test cost and privacy budgets, and write executive risk memos mapped to NIST controls.
+          </p>
+        </div>
+      </div>
+
+      <div class="rule-box">
+        <h3>The Classroom AI Verification Rule</h3>
+        <p>
+          Generative AI tools are permitted as coding and brainstorming partners, never as unverified authorities. Every AI-assisted query, model, or policy memo must include a short <strong>Verification Log</strong> documenting: (1) the exact business constraint tested, (2) one security or data-integrity failure the student checked for, and (3) empirical evidence from code output confirming the check passed.
+        </p>
+      </div>
+    </section>
+
+    <section id="stack" class="content-section" aria-labelledby="stack-heading">
+      <h2 id="stack-heading" class="section-heading">Open-source teaching stack &amp; companion guides</h2>
+      <p class="section-sub">
+        All readings, standards, datasets, and coding tutorials are publicly accessible so students retain their entire toolkit after graduation.
+      </p>
+
+      <div class="stack-grid">
+        <div class="stack-box">
+          <h3>Public Cybersecurity &amp; AI Standards</h3>
+          <ul class="link-list">
+            <li>
+              <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener">NIST Cybersecurity Framework (CSF) 2.0</a>
+              <span class="link-desc">Governance, access control (PR.AA), detection, and response taxonomy.</span>
+            </li>
+            <li>
+              <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST AI Risk Management Framework (AI RMF 1.0)</a>
+              <span class="link-desc">Govern, Map, Measure, and Manage lifecycle for enterprise AI systems.</span>
+            </li>
+            <li>
+              <a href="https://owasp.org/www-project-top-10-for-large-language-model-applications/" target="_blank" rel="noopener">OWASP Top 10 for LLM Applications</a>
+              <span class="link-desc">Prompt injection, sensitive information disclosure, and excessive agency controls.</span>
+            </li>
+            <li>
+              <a href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" target="_blank" rel="noopener">HHS Healthcare Data Breach Portal</a>
+              <span class="link-desc">Public incident ledger used in classroom breach-cost and governance case studies.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="stack-box">
+          <h3>Open Analytics &amp; Privacy Infrastructure</h3>
+          <ul class="link-list">
+            <li>
+              <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Google Colab</a>
+              <span class="link-desc">Browser-based Python execution requiring zero local IT setup.</span>
+            </li>
+            <li>
+              <a href="https://duckdb.org/" target="_blank" rel="noopener">SQLite &amp; DuckDB</a>
+              <span class="link-desc">In-process relational engines for parameterized queries, views, and join auditing.</span>
+            </li>
+            <li>
+              <a href="https://scikit-learn.org/stable/" target="_blank" rel="noopener">Scikit-learn</a>
+              <span class="link-desc">Unsupervised anomaly detection and cost-sensitive supervised triage models.</span>
+            </li>
+            <li>
+              <a href="https://flower.ai/" target="_blank" rel="noopener">Flower (flwr.ai)</a>
+              <span class="link-desc">Open-source federated learning framework for multi-site privacy labs.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="stack-box" style="grid-column: 1 / -1;">
+          <h3>Chenhao Zhou's Open Companion Guides &amp; Handbooks</h3>
+          <ul class="link-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px 24px;">
+            <li>
+              <a href="../sql-guide/index.html">Interactive SQL Guide</a>
+              <span class="link-desc">Relational joins, aggregation invariants, and analytical query patterns.</span>
+            </li>
+            <li>
+              <a href="../python-guide/index.html">Applied Python Guide</a>
+              <span class="link-desc">Dataframes, reproducible notebooks, and scripting foundations.</span>
+            </li>
+            <li>
+              <a href="../ml-course/index.html">Machine Learning Foundations Course</a>
+              <span class="link-desc">Core validation, bias-variance tradeoffs, and model evaluation.</span>
+            </li>
+            <li>
+              <a href="../handbooks/Prompt_Engineering_in_Academic_Teaching.pdf">Prompt Engineering in Academic Teaching (PDF)</a>
+              <span class="link-desc">Structured prompting rubrics and verification workflows for university courses.</span>
+            </li>
+            <li>
+              <a href="../guides/Guide_2_AI_Coding_with_Claude.pdf">Guide 2: AI Coding with Verification (PDF)</a>
+              <span class="link-desc">Practical workflow for auditing AI-drafted code before deployment.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <span>Business Analytics with AI &amp; Enterprise Cybersecurity · Open Instructional Portal by Chenhao Zhou</span>
+    <span><a href="../teaching.html">Back to Teaching Portfolio</a></span>
+  </div>
+</footer>
+
+<script>
+  const schedules = {
+    '15w': {
+      title: '15-Week Cohort Pacing (Undergraduate / Full-Time MBA)',
+      note: 'Designed for mixed-background undergraduate, transfer, and full-time MBA cohorts. Early weeks build relational SQL and Python fluency alongside NIST CSF 2.0 governance, reserving dedicated lab sessions for scaffolded debugging and team capstone reviews.',
+      rows: [
+        ['Weeks 1–2', 'Enterprise Data Architecture & AI Risk Foundations', 'Threat modeling a business analytics workflow; AI Verification Log setup', 'NIST CSF 2.0 (GV), SQLite'],
+        ['Weeks 3–5', 'Unit 1: Secure SQL, Access Control & AI Query Auditing', 'Session 1 Workbench + Colab Lab: Parameterized SQL, RBAC views, join-fanout audit', 'OWASP SQLi, NIST PR.AA, DuckDB'],
+        ['Weeks 6–8', 'Data Quality, Lineage & Anomaly Detection Foundations', 'Unsupervised log exploration with IsolationForest; handling extreme class imbalance', 'Scikit-learn, HHS Breach Portal'],
+        ['Weeks 9–10', 'Unit 2: Cost-Sensitive ML Triage & Security Operations', 'Session 2 Simulator + Triage Lab: Calibrating alert thresholds to breach and analyst costs', 'Scikit-learn, ROC/PR Cost Curves'],
+        ['Weeks 11–12', 'Unit 3: Multi-Site Privacy & Federated Learning', 'Session 3 Simulator + Flower Lab: Centralized pooling vs. federated averaging with DP', 'Flower (flwr), Differential Privacy'],
+        ['Weeks 13–14', 'Agentic AI Security, Prompt Injection & Tool Governance', 'Red-teaming an analytics copilot; least-privilege tool permission matrix', 'OWASP LLM Top 10, NIST AI RMF 1.0'],
+        ['Week 15', 'Executive Capstone & Live Security Audit Defense', 'End-to-end audited analytics prototype + 1-page board risk brief', 'Full Open-Source Stack']
+      ]
+    },
+    '8w': {
+      title: '8-Week Accelerated Pacing (Evening / Online Graduate)',
+      note: 'Structured for working professionals and evening graduate students. Each week pairs a focused 15-minute asynchronous concept brief with a live evening clinic and a three-route lab so students can immediately apply security checks to workplace workflows.',
+      rows: [
+        ['Week 1', 'AI-Assisted Analytics Risk & Governance Baseline', 'Mapping an enterprise analytics pipeline to NIST CSF 2.0 & AI RMF 1.0', 'NIST CSF 2.0, NIST AI RMF 1.0'],
+        ['Week 2', 'Unit 1: When AI Writes the Query (SQL & Access Control)', 'Session 1 Workbench + Colab Lab (Foundation / Core / Extension tracks)', 'SQLite, OWASP SQLi, PR.AA'],
+        ['Week 3', 'Relational Integrity & Automated Data Auditing', 'Building automated row-count, schema, and PII-masking assertions in Python', 'DuckDB, Python, Pytest'],
+        ['Week 4', 'Unit 2: Fraud, Intrusion & Cost-Sensitive ML Triage', 'Session 2 Simulator + IsolationForest / Gradient Boosting threshold calibration', 'Scikit-learn, Cost Curves'],
+        ['Week 5', 'Operational Resilience & Breach Impact Modeling', 'Quantifying incident costs and triage capacity using public breach records', 'HHS Breach Portal, Python'],
+        ['Week 6', 'Unit 3: Privacy-Preserving & Federated Analytics', 'Session 3 Simulator + Flower multi-site federated learning & DP noise audit', 'Flower (flwr), Differential Privacy'],
+        ['Week 7', 'Agentic AI Governance & Prompt-Injection Defense', 'Interactive OWASP LLM Top 10 tool-permission audit and red-team stress test', 'OWASP LLM Top 10, AI RMF'],
+        ['Week 8', 'Applied Workplace Capstone & Executive Briefing', 'Audited enterprise analytics workflow + board-ready governance memo', 'Full Open-Source Stack']
+      ]
+    }
+  };
+
+  const btn15 = document.getElementById('btn-15w');
+  const btn8 = document.getElementById('btn-8w');
+  const noteBox = document.getElementById('schedule-note');
+  const tbody = document.getElementById('schedule-body');
+
+  function renderSchedule(mode) {
+    const data = schedules[mode];
+    btn15.classList.toggle('active', mode === '15w');
+    btn15.setAttribute('aria-pressed', mode === '15w');
+    btn8.classList.toggle('active', mode === '8w');
+    btn8.setAttribute('aria-pressed', mode === '8w');
+
+    noteBox.innerHTML = '<h3>' + data.title + '</h3><p>' + data.note + '</p>';
+    tbody.innerHTML = data.rows.map(function (r) {
+      return '<tr>' +
+        '<td class="week-cell">' + r[0] + '</td>' +
+        '<td><strong>' + r[1] + '</strong></td>' +
+        '<td>' + r[2] + '</td>' +
+        '<td>' + r[3] + '</td>' +
+        '</tr>';
+    }).join('');
+  }
+
+  btn15.addEventListener('click', function () { renderSchedule('15w'); });
+  btn8.addEventListener('click', function () { renderSchedule('8w'); });
+  renderSchedule('15w');
+</script>
+</body>
+</html>
