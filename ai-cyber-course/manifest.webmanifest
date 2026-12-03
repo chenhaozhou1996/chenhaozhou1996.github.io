@@ -1,0 +1,9 @@
+{
+  "name": "CyberOps & AI Simulation Studio",
+  "short_name": "CyberAI Studio",
+  "description": "Interactive Business Analytics with AI & Enterprise Cybersecurity Simulation Studio by Chenhao Zhou",
+  "start_url": "./index.html?tab=factory",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617"
+}
