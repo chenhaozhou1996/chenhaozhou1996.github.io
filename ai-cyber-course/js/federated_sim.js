@@ -18,18 +18,7 @@
   let poisonedCaught = 0;
   let tick = 0;
 
-  const unifiedModules = [
-    ['Module 1', 'Smart Manufacturing OT/IT Cyber-Physical Defense — IT/OT DMZ micro-segmentation, predictive maintenance, and cost-sensitive anomaly triage'],
-    ['Module 2', 'SQL Access Control & Live Python Telemetry Auditing — Parameterized queries, RBAC masked views, join-fanout checks, and physics-informed sensor auditing'],
-    ['Module 3', 'Enterprise AI Prompt & Agentic Guardrail Engineering — OWASP LLM Top 10 red-teaming, indirect prompt-injection quarantine, and human-in-the-loop tool locks'],
-    ['Module 4', 'Privacy-Preserving Federated Analytics & Governance — Multi-site Flower (flwr) training, differential privacy budgets, Byzantine defense, and NIST AI RMF 1.0']
-  ];
-
-  function renderUnifiedModules() {
-    document.getElementById('syl-body').innerHTML = unifiedModules.map(function (r) {
-      return '<tr><td style="color:#67e8f9;font-family:monospace;white-space:nowrap;">' + r[0] + '</td><td>' + r[1] + '</td></tr>';
-    }).join('');
-  }
+  // The course roadmap is static HTML in index.html (Tab 4 right column).
 
   function updateMetrics() {
     const eps = parseFloat(document.getElementById('fed-eps').value);
@@ -216,7 +205,6 @@
     updateMetrics();
   });
 
-  renderUnifiedModules();
   updateMetrics();
   requestAnimationFrame(loop);
 })();

@@ -1,7 +1,9 @@
-const CACHE = 'cyberai-studio-v1';
+const CACHE = 'cyberai-studio-v2';
 const ASSETS = [
   './index.html',
   './css/studio.css',
+  './js/py_bridge.js',
+  './js/guardian_presets.js',
   './js/sim_factory_cyber.js',
   './js/pyodide_live_lab.js',
   './js/prompt_arena.js',
