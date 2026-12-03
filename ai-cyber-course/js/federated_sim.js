@@ -18,32 +18,15 @@
   let poisonedCaught = 0;
   let tick = 0;
 
-  const syllabus = {
-    '15w': [
-      ['Wk 1–2', 'Enterprise AI Risk & NIST CSF 2.0'],
-      ['Wk 3–5', 'SQL Access Control, RBAC & SQLi Lab'],
-      ['Wk 6–8', 'OT/IT Anomaly Detection & Class Imbalance'],
-      ['Wk 9–10', 'Cost-Sensitive ML Triage & SOC Capacity'],
-      ['Wk 11–12', 'Federated Learning (Flower) & DP Privacy'],
-      ['Wk 13–14', 'Agentic AI Guardrails & OWASP LLM Top 10'],
-      ['Wk 15', 'Capstone Simulation & Executive Risk Brief']
-    ],
-    '8w': [
-      ['Wk 1', 'NIST CSF 2.0 & AI RMF Governance Baseline'],
-      ['Wk 2', 'Live SQLite RBAC, Parameterization & Fan-Out'],
-      ['Wk 3', 'Smart Factory OT/IT Digital Twin Defense'],
-      ['Wk 4', 'Cost-Sensitive ML Intrusion Triage'],
-      ['Wk 5', 'Public Breach Cost Modeling (HHS Ledger)'],
-      ['Wk 6', 'Multi-Site Federated Learning & DP Budget'],
-      ['Wk 7', 'Prompt Injection & Tool-Permission Arena'],
-      ['Wk 8', 'Workplace Capstone & Live Audit Defense']
-    ]
-  };
+  const unifiedModules = [
+    ['Module 1', 'Smart Manufacturing OT/IT Cyber-Physical Defense — IT/OT DMZ micro-segmentation, predictive maintenance, and cost-sensitive anomaly triage'],
+    ['Module 2', 'SQL Access Control & Live Python Telemetry Auditing — Parameterized queries, RBAC masked views, join-fanout checks, and physics-informed sensor auditing'],
+    ['Module 3', 'Enterprise AI Prompt & Agentic Guardrail Engineering — OWASP LLM Top 10 red-teaming, indirect prompt-injection quarantine, and human-in-the-loop tool locks'],
+    ['Module 4', 'Privacy-Preserving Federated Analytics & Governance — Multi-site Flower (flwr) training, differential privacy budgets, Byzantine defense, and NIST AI RMF 1.0']
+  ];
 
-  function renderSyllabus(mode) {
-    document.getElementById('syl-15w').classList.toggle('active', mode === '15w');
-    document.getElementById('syl-8w').classList.toggle('active', mode === '8w');
-    document.getElementById('syl-body').innerHTML = syllabus[mode].map(function (r) {
+  function renderUnifiedModules() {
+    document.getElementById('syl-body').innerHTML = unifiedModules.map(function (r) {
       return '<tr><td style="color:#67e8f9;font-family:monospace;white-space:nowrap;">' + r[0] + '</td><td>' + r[1] + '</td></tr>';
     }).join('');
   }
@@ -224,8 +207,6 @@
     document.getElementById(id).addEventListener('input', updateMetrics);
     document.getElementById(id).addEventListener('change', updateMetrics);
   });
-  document.getElementById('syl-15w').addEventListener('click', function () { renderSyllabus('15w'); });
-  document.getElementById('syl-8w').addEventListener('click', function () { renderSyllabus('8w'); });
 
   window.StudioBus.onReset(function () {
     pulses = [];
@@ -235,7 +216,7 @@
     updateMetrics();
   });
 
-  renderSyllabus('15w');
+  renderUnifiedModules();
   updateMetrics();
   requestAnimationFrame(loop);
 })();
