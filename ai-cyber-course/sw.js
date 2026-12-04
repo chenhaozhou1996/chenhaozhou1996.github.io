@@ -1,13 +1,9 @@
-const CACHE = 'cyberai-studio-v2';
+const CACHE = 'intro-cyber-course-v3';
 const ASSETS = [
   './index.html',
   './css/studio.css',
   './js/py_bridge.js',
-  './js/guardian_presets.js',
-  './js/sim_factory_cyber.js',
-  './js/pyodide_live_lab.js',
-  './js/prompt_arena.js',
-  './js/federated_sim.js'
+  './js/intro_cyber_labs.js'
 ];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).catch(() => {}));
