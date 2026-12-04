@@ -1,0 +1,2123 @@
+WEBVTT
+
+1
+00:00:00.603 --> 00:00:04.154
+Look at the first practice question on the
+screen.
+
+2
+00:00:04.864 --> 00:00:10.089
+Before you try to calculate anything, what
+does the manager actually need
+
+3
+00:00:10.090 --> 00:00:11.539
+to decide?
+
+4
+00:00:12.278 --> 00:00:16.085
+That's how I'd like you to use these old
+questions.
+
+5
+00:00:16.795 --> 00:00:20.034
+The practice questions are on one tab.
+
+6
+00:00:20.744 --> 00:00:25.514
+The concept reference beside them helps
+you check why an answer makes
+
+7
+00:00:25.515 --> 00:00:26.623
+sense.
+
+8
+00:00:27.362 --> 00:00:32.049
+We'll start with forecasting, then read a
+regression table and check a
+
+9
+00:00:32.050 --> 00:00:33.726
+causal claim.
+
+10
+00:00:34.521 --> 00:00:39.604
+As we go, try answering my question before
+I show you the next part of the
+
+11
+00:00:39.605 --> 00:00:40.997
+example.
+
+12
+00:00:45.508 --> 00:00:49.068
+On slide four, follow the order from left
+to right.
+
+13
+00:00:49.698 --> 00:00:53.330
+A bag of rice is already packed when the
+shopper chooses it.
+
+14
+00:00:53.959 --> 00:00:55.631
+That is make to stock.
+
+15
+00:00:56.285 --> 00:01:01.249
+Now picture the computer buyer from our
+discussion who asks for sixty-four
+
+16
+00:01:01.250 --> 00:01:02.897
+gigabytes of memory.
+
+17
+00:01:03.526 --> 00:01:07.498
+If the parts are ready and the order
+determines their combination,
+
+18
+00:01:07.499 --> 00:01:09.435
+that's assemble to order.
+
+19
+00:01:10.065 --> 00:01:13.553
+If production waits for the order, that's
+make to order.
+
+20
+00:01:14.182 --> 00:01:18.881
+If the requested device needs design work,
+that's engineer to order.
+
+21
+00:01:19.511 --> 00:01:23.724
+For a multiple-choice example, ask which
+activity first waits for the
+
+22
+00:01:23.725 --> 00:01:24.864
+customer.
+
+23
+00:01:27.482 --> 00:01:30.115
+Turn to slides fourteen and fifteen.
+
+24
+00:01:30.743 --> 00:01:33.062
+Start with the table on fourteen.
+
+25
+00:01:33.714 --> 00:01:36.370
+Now answer the question I used in class.
+
+26
+00:01:36.998 --> 00:01:39.630
+Two managers need a demand forecast.
+
+27
+00:01:40.258 --> 00:01:43.930
+One has run her store in the same area for
+several years.
+
+28
+00:01:44.558 --> 00:01:47.189
+Which observations would you ask her for?
+
+29
+00:01:47.841 --> 00:01:51.440
+She can look at sales for comparable
+periods in that store.
+
+30
+00:01:52.044 --> 00:01:55.377
+The other manager is opening in Arkansas.
+
+31
+00:01:55.981 --> 00:01:58.976
+His own store has no history to average.
+
+32
+00:01:59.580 --> 00:02:03.901
+Here a regression using comparable sites
+and demand drivers could give him
+
+33
+00:02:03.902 --> 00:02:05.279
+a forecast.
+
+34
+00:02:05.907 --> 00:02:07.863
+Explain your choice aloud.
+
+35
+00:02:10.455 --> 00:02:13.571
+There is a second reason to look beyond
+the recent series.
+
+36
+00:02:14.115 --> 00:02:16.060
+This time the history exists.
+
+37
+00:02:16.625 --> 00:02:20.578
+Look at the life-cycle slide and think
+about the iPhone we discussed.
+
+38
+00:02:21.164 --> 00:02:24.404
+Sales just after launch can help with the
+next few weeks while the phone
+
+39
+00:02:24.405 --> 00:02:26.037
+is in the same stage.
+
+40
+00:02:26.601 --> 00:02:29.948
+As the next release approaches, the older
+phone matures.
+
+41
+00:02:30.492 --> 00:02:34.779
+On slide fifteen, historical analogy
+offers a comparison with a similar
+
+42
+00:02:34.780 --> 00:02:35.658
+launch.
+
+43
+00:02:36.180 --> 00:02:39.255
+Would you extend that early growth rate
+for another year?
+
+44
+00:02:39.820 --> 00:02:41.514
+Explain what has changed.
+
+45
+00:02:42.037 --> 00:02:44.714
+The Arkansas manager lacked a history.
+
+46
+00:02:45.258 --> 00:02:48.877
+This manager has a history and must judge
+how far it travels.
+
+47
+00:02:51.516 --> 00:02:55.197
+Move to slide twenty-two, the page labeled
+Trends.
+
+48
+00:02:55.826 --> 00:02:58.924
+In class we used a discussion question
+here.
+
+49
+00:02:59.553 --> 00:03:03.303
+Imagine a product whose cumulative
+adoption starts slowly,
+
+50
+00:03:03.304 --> 00:03:06.566
+gains momentum, and then approaches a
+limit.
+
+51
+00:03:07.148 --> 00:03:10.131
+Trace the shape with your finger before
+you choose it.
+
+52
+00:03:10.737 --> 00:03:13.299
+An S-curve captures those three stages.
+
+53
+00:03:13.928 --> 00:03:18.774
+If gains stay about the same each period,
+a line is a better description.
+
+54
+00:03:19.356 --> 00:03:21.919
+Convex growth has increasing gains.
+
+55
+00:03:22.501 --> 00:03:25.181
+Concave growth has diminishing gains.
+
+56
+00:03:25.786 --> 00:03:29.513
+For a short answer, name your shape and
+tell me which feature of the
+
+57
+00:03:29.514 --> 00:03:31.867
+business situation led you to it.
+
+58
+00:03:35.470 --> 00:03:38.856
+Return to the workbook and try question
+one point three.
+
+59
+00:03:39.424 --> 00:03:42.659
+Here is a way to show the steps I asked
+for in the review.
+
+60
+00:03:43.205 --> 00:03:45.891
+The concessions manager has crowds of
+fifty,
+
+61
+00:03:45.892 --> 00:03:49.061
+fifty-five, and sixty thousand, in that
+order.
+
+62
+00:03:49.607 --> 00:03:52.382
+The question gives the weights most recent
+first.
+
+63
+00:03:52.928 --> 00:03:56.446
+Before you multiply, point to the crowd
+that gets the half.
+
+64
+00:03:57.015 --> 00:03:58.565
+It's sixty thousand.
+
+65
+00:03:59.155 --> 00:04:02.017
+Add half of sixty, three tenths of
+fifty-five,
+
+66
+00:04:02.018 --> 00:04:03.635
+and two tenths of fifty.
+
+67
+00:04:04.181 --> 00:04:07.590
+The forecast is fifty-six and a half
+thousand fans.
+
+68
+00:04:08.180 --> 00:04:11.872
+Include that unit so the manager knows
+what to order against.
+
+69
+00:04:15.562 --> 00:04:18.577
+Why did the newest game get the largest
+weight?
+
+70
+00:04:19.253 --> 00:04:22.321
+That was a condition in the practice
+question.
+
+71
+00:04:22.997 --> 00:04:27.468
+A manager has to decide whether that
+condition makes sense.
+
+72
+00:04:28.170 --> 00:04:32.901
+In the review I used a drinks retailer
+forecasting Saturday night.
+
+73
+00:04:33.603 --> 00:04:38.125
+Friday night might tell you more than
+Thursday night if the weekend sales
+
+74
+00:04:38.126 --> 00:04:40.517
+pattern has already started.
+
+75
+00:04:41.193 --> 00:04:45.794
+For a travel business, think about winter
+break and summer break.
+
+76
+00:04:46.470 --> 00:04:51.018
+A comparable holiday from an earlier year
+may be more useful than the
+
+77
+00:04:51.019 --> 00:04:53.359
+immediately preceding week.
+
+78
+00:04:54.035 --> 00:04:57.856
+Which period would you weight, and what
+evidence supports it?
+
+79
+00:05:02.468 --> 00:05:04.992
+Find part C of question one point four.
+
+80
+00:05:05.536 --> 00:05:09.191
+The first line is enough to recall how
+simple smoothing works.
+
+81
+00:05:09.735 --> 00:05:13.933
+The February forecast is one hundred, and
+February admissions come in at
+
+82
+00:05:13.934 --> 00:05:15.306
+one hundred five.
+
+83
+00:05:15.871 --> 00:05:18.700
+These entries are in hundreds of
+admissions.
+
+84
+00:05:19.244 --> 00:05:20.745
+The error is five.
+
+85
+00:05:21.311 --> 00:05:23.856
+With a smoothing parameter of three
+tenths,
+
+86
+00:05:23.857 --> 00:05:26.120
+how much of that error goes into March?
+
+87
+00:05:26.707 --> 00:05:30.863
+One and a half, giving a March forecast of
+one hundred one and a half.
+
+88
+00:05:31.407 --> 00:05:33.844
+The review focused on this simple update.
+
+89
+00:05:34.388 --> 00:05:38.696
+Trend-adjusted smoothing was outside the
+final-exam scope I described.
+
+90
+00:05:39.284 --> 00:05:41.873
+Explain why the method fits your series.
+
+91
+00:05:45.541 --> 00:05:50.041
+A student asked whether she could write
+the calculation on paper.
+
+92
+00:05:50.778 --> 00:05:51.725
+Yes.
+
+93
+00:05:52.409 --> 00:05:57.304
+Handwriting or typing was fine for the
+take-home work we discussed.
+
+94
+00:05:58.014 --> 00:06:02.172
+She also asked whether everyone had to use
+Google Colab.
+
+95
+00:06:02.830 --> 00:06:07.302
+Colab was available, and a slider is
+useful when you want to see a
+
+96
+00:06:07.303 --> 00:06:09.671
+parameter change a figure.
+
+97
+00:06:10.329 --> 00:06:15.118
+For this update, a line of arithmetic
+already shows what happened.
+
+98
+00:06:15.803 --> 00:06:20.354
+Whichever tool you use, leave the method,
+the substitution,
+
+99
+00:06:20.355 --> 00:06:23.882
+the units, and the reason for your choice
+visible.
+
+100
+00:06:24.592 --> 00:06:27.855
+A reader should be able to follow your
+decision.
+
+101
+00:06:31.567 --> 00:06:34.980
+Now think back to the Miami Heat ticket
+example.
+
+102
+00:06:35.689 --> 00:06:40.205
+In the summer of twenty ten, the players
+on the team changed,
+
+103
+00:06:40.206 --> 00:06:44.251
+and the ticket office faced a different
+question about demand.
+
+104
+00:06:44.934 --> 00:06:49.871
+Suppose you use earlier seasons to predict
+how many tickets fans will
+
+105
+00:06:49.872 --> 00:06:50.817
+want.
+
+106
+00:06:51.500 --> 00:06:55.543
+Which part of that earlier pattern would
+you trust once the roster
+
+107
+00:06:55.544 --> 00:06:56.726
+changes?
+
+108
+00:06:57.409 --> 00:07:01.532
+That's a reason to look closely at what
+the model measures.
+
+109
+00:07:02.241 --> 00:07:04.946
+Let's read a different model together.
+
+110
+00:07:05.602 --> 00:07:10.855
+The table on the next page gives you
+everything you need to interpret it.
+
+111
+00:07:16.522 --> 00:07:21.249
+Here is the practice table I brought up
+after the basketball example.
+
+112
+00:07:21.928 --> 00:07:23.611
+Read its title first.
+
+113
+00:07:24.240 --> 00:07:28.741
+The outcome is the number of days it takes
+to fulfill an order.
+
+114
+00:07:29.394 --> 00:07:32.663
+Each named row is a potential predictor.
+
+115
+00:07:33.317 --> 00:07:38.469
+The final-exam task I described was to
+interpret a table that has already
+
+116
+00:07:38.470 --> 00:07:39.978
+been estimated.
+
+117
+00:07:40.607 --> 00:07:44.151
+Before choosing an answer to question four
+point one,
+
+118
+00:07:44.152 --> 00:07:49.431
+find the estimate, its standard error, its
+ninety-five percent confidence
+
+119
+00:07:49.432 --> 00:07:51.594
+interval and its p-value.
+
+120
+00:07:52.272 --> 00:07:54.359
+Say what each column tells you.
+
+121
+00:07:55.013 --> 00:07:58.859
+That's the part to remember when the
+variable names change.
+
+122
+00:08:02.482 --> 00:08:06.288
+One question from our earlier extra-credit
+discussion came up twice in the
+
+123
+00:08:06.289 --> 00:08:07.195
+review.
+
+124
+00:08:07.739 --> 00:08:11.906
+Why do a ninety-five percent confidence
+interval and a five percent test
+
+125
+00:08:11.907 --> 00:08:13.438
+give the same decision?
+
+126
+00:08:13.982 --> 00:08:15.673
+Look at the concept reference.
+
+127
+00:08:16.197 --> 00:08:18.755
+The null value for this coefficient is
+zero.
+
+128
+00:08:19.298 --> 00:08:23.667
+A matching two-sided confidence interval
+contains the coefficient values
+
+129
+00:08:23.668 --> 00:08:26.004
+the test would fail to reject at that
+level.
+
+130
+00:08:26.548 --> 00:08:31.240
+If zero falls outside, the two-sided
+p-value is below point zero five.
+
+131
+00:08:31.764 --> 00:08:35.147
+That is evidence against a zero
+coefficient under the model.
+
+132
+00:08:35.691 --> 00:08:38.912
+It does not tell us the probability that a
+business action caused the
+
+133
+00:08:38.913 --> 00:08:39.879
+outcome.
+
+134
+00:08:43.478 --> 00:08:45.816
+Come back to the coefficient column.
+
+135
+00:08:46.460 --> 00:08:49.679
+What is one unit of technology investment
+here?
+
+136
+00:08:50.276 --> 00:08:52.828
+The label says millions of dollars.
+
+137
+00:08:53.448 --> 00:08:57.813
+Holding the other listed predictors fixed,
+an additional million dollars
+
+138
+00:08:57.814 --> 00:09:02.368
+of investment is associated with two point
+four five fewer fulfillment
+
+139
+00:09:02.369 --> 00:09:03.251
+days,
+
+140
+00:09:03.252 --> 00:09:04.612
+on average.
+
+141
+00:09:05.280 --> 00:09:07.570
+Now move to number of workers.
+
+142
+00:09:08.214 --> 00:09:12.650
+One more worker is associated with point
+one eight fewer days.
+
+143
+00:09:13.318 --> 00:09:15.727
+Notice the change in the first unit.
+
+144
+00:09:16.347 --> 00:09:18.113
+Here it is a worker.
+
+145
+00:09:18.708 --> 00:09:20.712
+The outcome is still days.
+
+146
+00:09:21.356 --> 00:09:25.865
+Use the word associated when the table
+alone is your evidence.
+
+147
+00:09:29.603 --> 00:09:32.444
+Remember the Stephen Curry analogy.
+
+148
+00:09:33.154 --> 00:09:37.613
+Two shooters can have similar average
+percentages with different
+
+149
+00:09:37.614 --> 00:09:39.688
+game-to-game swings.
+
+150
+00:09:40.398 --> 00:09:45.568
+The analogy reminds us to ask about
+variability as well as the
+
+151
+00:09:45.569 --> 00:09:46.847
+average.
+
+152
+00:09:47.586 --> 00:09:51.876
+In the table, the standard error has a
+specific job.
+
+153
+00:09:52.643 --> 00:09:58.069
+It describes sampling uncertainty in the
+estimated coefficient.
+
+154
+00:09:58.836 --> 00:10:03.268
+Find point six five beside the technology
+estimate.
+
+155
+00:10:04.035 --> 00:10:07.785
+It tells you about the precision of that
+estimate.
+
+156
+00:10:08.552 --> 00:10:13.580
+It is not the variation in fulfillment
+times across orders.
+
+157
+00:10:14.376 --> 00:10:18.665
+On the exam, tell me what the uncertainty
+belongs to.
+
+158
+00:10:25.543 --> 00:10:29.004
+Which predictor looked different from the
+other rows?
+
+159
+00:10:29.717 --> 00:10:33.443
+Find wall color, the one we stopped on in
+class.
+
+160
+00:10:34.103 --> 00:10:37.141
+The estimate is negative point three.
+
+161
+00:10:37.855 --> 00:10:42.874
+Now read both endpoints, negative one
+point zero eight and positive point
+
+162
+00:10:42.875 --> 00:10:44.011
+four eight.
+
+163
+00:10:44.671 --> 00:10:50.008
+Before you look at the p-value, decide
+whether the interval covers zero.
+
+164
+00:10:50.722 --> 00:10:51.858
+It does.
+
+165
+00:10:52.518 --> 00:10:56.825
+The p-value of point four five gives the
+same decision.
+
+166
+00:10:57.512 --> 00:11:01.528
+We cannot rule out a zero coefficient at
+this level.
+
+167
+00:11:02.215 --> 00:11:05.174
+That leaves several plausible values.
+
+168
+00:11:05.887 --> 00:11:10.854
+Choose the answer to four point two that
+makes exactly that claim.
+
+169
+00:11:14.515 --> 00:11:17.108
+A student brought us back to R-squared.
+
+170
+00:11:17.799 --> 00:11:21.058
+Notice where it appears, below the
+coefficients.
+
+171
+00:11:21.700 --> 00:11:24.663
+It belongs to the fitted model as a whole.
+
+172
+00:11:25.305 --> 00:11:29.675
+Here the four predictors together account
+for sixty-two percent of the
+
+173
+00:11:29.676 --> 00:11:34.293
+observed variation in fulfillment time in
+this sample.
+
+174
+00:11:34.935 --> 00:11:37.848
+That does not tell you which predictor
+matters,
+
+175
+00:11:37.849 --> 00:11:41.454
+or how accurately the model will predict
+new orders.
+
+176
+00:11:42.120 --> 00:11:44.367
+Look at question four point three.
+
+177
+00:11:45.009 --> 00:11:49.650
+Adjusted R-squared is point five nine and
+takes the number of predictors
+
+178
+00:11:49.651 --> 00:11:51.009
+into account.
+
+179
+00:11:51.676 --> 00:11:56.861
+Use the row for a specific association and
+the footer for overall fit.
+
+180
+00:11:59.566 --> 00:12:04.053
+A student asked whether the task was to
+explain what each part of the
+
+181
+00:12:04.054 --> 00:12:05.754
+table means.
+
+182
+00:12:06.535 --> 00:12:09.462
+Yes, and we went back to one detail.
+
+183
+00:12:10.159 --> 00:12:13.559
+Cover the p-value in the wall-color row.
+
+184
+00:12:14.256 --> 00:12:17.432
+Can you explain the decision from the
+interval,
+
+185
+00:12:17.433 --> 00:12:22.200
+then uncover the p-value and explain why
+it agrees?
+
+186
+00:12:22.953 --> 00:12:28.444
+Now point to R-squared and tell me why it
+answers a different question.
+
+187
+00:12:29.141 --> 00:12:32.988
+That short explanation is the level I
+asked for.
+
+188
+00:12:33.685 --> 00:12:39.203
+When the exam supplies new labels, use the
+same sequence and substitute
+
+189
+00:12:39.204 --> 00:12:40.848
+the correct units.
+
+190
+00:12:44.516 --> 00:12:49.235
+Turn from the regression table to the
+causal question in the workbook.
+
+191
+00:12:49.972 --> 00:12:54.058
+Loyalty-card users spend thirty percent
+more per visit.
+
+192
+00:12:54.744 --> 00:12:57.460
+That is a comparison we can observe.
+
+193
+00:12:58.118 --> 00:13:02.546
+The marketing team wants to know whether
+offering the card to other
+
+194
+00:13:02.547 --> 00:13:05.184
+customers would increase spending.
+
+195
+00:13:05.868 --> 00:13:07.951
+That is a different question.
+
+196
+00:13:08.637 --> 00:13:13.091
+Existing loyal shoppers may be more
+inclined to sign up in the first
+
+197
+00:13:13.092 --> 00:13:14.172
+place.
+
+198
+00:13:14.858 --> 00:13:19.946
+Think of the same kind of shopper
+receiving the offer or not receiving it.
+
+199
+00:13:20.632 --> 00:13:25.243
+State the decision in your own words and
+identify what the observed
+
+200
+00:13:25.244 --> 00:13:27.855
+difference leaves unresolved.
+
+201
+00:13:31.494 --> 00:13:34.045
+Recall the two examples from class.
+
+202
+00:13:34.640 --> 00:13:38.511
+A well-equipped hospital can show high
+mortality when the sickest patients
+
+203
+00:13:38.512 --> 00:13:39.677
+are sent there.
+
+204
+00:13:40.227 --> 00:13:44.583
+Before judging its performance, compare
+patients of similar severity.
+
+205
+00:13:45.155 --> 00:13:48.851
+The raw comparison mixes different patient
+populations.
+
+206
+00:13:49.445 --> 00:13:52.679
+Now think of the old buildings still
+standing on your street.
+
+207
+00:13:53.229 --> 00:13:56.331
+The buildings that failed or were
+demolished are missing.
+
+208
+00:13:56.903 --> 00:13:58.795
+That is survivorship bias.
+
+209
+00:13:59.367 --> 00:14:03.348
+When you see a multiple-choice scenario
+about reverse causation,
+
+210
+00:14:03.349 --> 00:14:07.879
+confounding or selection, identify what
+happened to the comparison in that
+
+211
+00:14:07.880 --> 00:14:10.872
+particular case before you name the
+problem.
+
+212
+00:14:14.576 --> 00:14:16.990
+Look at the points together first.
+
+213
+00:14:17.661 --> 00:14:20.585
+The overall relationship slopes up.
+
+214
+00:14:21.309 --> 00:14:25.628
+Now follow the points of just one color
+and then the other.
+
+215
+00:14:26.298 --> 00:14:29.973
+Within each group the relationship slopes
+down.
+
+216
+00:14:30.698 --> 00:14:33.220
+What is the name of this reversal?
+
+217
+00:14:33.943 --> 00:14:35.768
+Simpson's paradox.
+
+218
+00:14:36.492 --> 00:14:41.106
+In the review I said you should be ready
+both to name it from a figure and
+
+219
+00:14:41.107 --> 00:14:45.238
+to explain what changed when the groups
+were separated.
+
+220
+00:14:45.935 --> 00:14:48.886
+That brings us back to the practice exam.
+
+221
+00:14:49.556 --> 00:14:54.545
+Beside each question, use its concept
+reference to check the reasoning you
+
+222
+00:14:54.546 --> 00:14:56.853
+would give in your own words.
+
+223
+00:15:00.493 --> 00:15:04.434
+We've covered forecasting, regression, and
+causal inference.
+
+224
+00:15:05.017 --> 00:15:07.931
+For the second half we'll go through
+linear programming,
+
+225
+00:15:07.932 --> 00:15:10.637
+economic order quantity, and queues.
+
+226
+00:15:11.267 --> 00:15:13.529
+Look at the Campus Corner Bakery.
+
+227
+00:15:14.112 --> 00:15:18.589
+Tomorrow morning the owner has to decide
+how many bagels and croissants to
+
+228
+00:15:18.590 --> 00:15:19.406
+make.
+
+229
+00:15:20.036 --> 00:15:23.743
+When did we need sales data, and when did
+we need a list of kitchen
+
+230
+00:15:23.744 --> 00:15:24.653
+limits?
+
+231
+00:15:25.282 --> 00:15:29.783
+Slides three and four lay out three
+questions about this one bakery.
+
+232
+00:15:30.366 --> 00:15:34.866
+Try to identify what each question is
+asking before we name a method.
+
+233
+00:15:37.512 --> 00:15:40.009
+Read the first line on slide three.
+
+234
+00:15:40.622 --> 00:15:45.005
+The owner asks, how many dozen bagels will
+we sell tomorrow?
+
+235
+00:15:45.618 --> 00:15:49.682
+Before looking at the method column, tell
+me what an answer would sound
+
+236
+00:15:49.683 --> 00:15:50.515
+like.
+
+237
+00:15:51.152 --> 00:15:54.874
+You might tell the owner to expect about
+twenty-five dozen.
+
+238
+00:15:55.511 --> 00:15:58.230
+That is a prediction in units of sales.
+
+239
+00:15:58.866 --> 00:16:04.032
+Earlier sales, the day of the week, and
+other information available today
+
+240
+00:16:04.033 --> 00:16:05.870
+can help you estimate it.
+
+241
+00:16:06.532 --> 00:16:09.862
+That is what the regression is being asked
+to do here.
+
+242
+00:16:12.499 --> 00:16:16.071
+Stay with the same bakery and read the
+second line.
+
+243
+00:16:16.710 --> 00:16:21.513
+If I cut the bagel price by one dollar,
+how many more dozen will we sell?
+
+244
+00:16:22.128 --> 00:16:25.889
+A forecast for one morning doesn't give me
+the difference caused by
+
+245
+00:16:25.890 --> 00:16:27.428
+changing the price.
+
+246
+00:16:28.019 --> 00:16:32.750
+I need a credible comparison between sales
+with the cut and the sales I
+
+247
+00:16:32.751 --> 00:16:34.645
+would otherwise have had.
+
+248
+00:16:35.283 --> 00:16:37.910
+That is the identification question.
+
+249
+00:16:38.524 --> 00:16:41.317
+Which part of the owner's sentence tells
+you this?
+
+250
+00:16:41.907 --> 00:16:44.866
+The owner is proposing to change
+something.
+
+251
+00:16:47.491 --> 00:16:51.096
+Now move to slide four and read the
+right-hand column.
+
+252
+00:16:51.686 --> 00:16:55.182
+Given the forecast, the recipes, and the
+kitchen capacity,
+
+253
+00:16:55.183 --> 00:16:56.930
+what should we actually bake?
+
+254
+00:16:57.476 --> 00:16:59.225
+The owner needs a plan.
+
+255
+00:16:59.836 --> 00:17:03.746
+Linear programming compares choices using
+a stated objective and the
+
+256
+00:17:03.747 --> 00:17:05.474
+available resources.
+
+257
+00:17:06.064 --> 00:17:09.384
+If you see these three methods in a
+multiple-choice question,
+
+258
+00:17:09.385 --> 00:17:11.897
+use the job the manager has given you.
+
+259
+00:17:12.487 --> 00:17:16.375
+Estimate what will happen, identify the
+effect of a change,
+
+260
+00:17:16.376 --> 00:17:19.873
+or optimize what to do with the
+information you already have.
+
+261
+00:17:22.498 --> 00:17:25.522
+Turn to the slide numbered ten at the
+bottom.
+
+262
+00:17:26.178 --> 00:17:29.681
+The heading is The Model, Campus Corner
+Bakery.
+
+263
+00:17:30.337 --> 00:17:34.267
+This is the model I pointed to when we
+discussed the short-answer
+
+264
+00:17:34.268 --> 00:17:35.326
+question.
+
+265
+00:17:36.007 --> 00:17:39.509
+You may get a paragraph about production,
+a warehouse,
+
+266
+00:17:39.510 --> 00:17:41.174
+or another business.
+
+267
+00:17:41.829 --> 00:17:46.290
+Your task is to translate that paragraph
+into a formal model.
+
+268
+00:17:46.970 --> 00:17:50.247
+You won't be asked to run the solver for
+this question.
+
+269
+00:17:50.927 --> 00:17:54.859
+Let's read the page in the order you
+should build your answer.
+
+270
+00:17:57.528 --> 00:17:58.931
+Start at the top.
+
+271
+00:17:59.594 --> 00:18:01.200
+What is x one?
+
+272
+00:18:01.864 --> 00:18:03.394
+What is x two?
+
+273
+00:18:04.083 --> 00:18:06.787
+Write a definition beside each one.
+
+274
+00:18:07.425 --> 00:18:10.995
+The first is dozens of bagels baked per
+day.
+
+275
+00:18:11.633 --> 00:18:15.203
+The second is dozens of croissants baked
+per day.
+
+276
+00:18:15.891 --> 00:18:20.380
+If you write only bagels and croissants,
+the reader still has to guess
+
+277
+00:18:20.381 --> 00:18:24.690
+whether a value of ten means ten pieces,
+ten dozen,
+
+278
+00:18:24.691 --> 00:18:26.757
+or ten batches a week.
+
+279
+00:18:27.395 --> 00:18:31.858
+The definition gives the owner an action
+they can recognize.
+
+280
+00:18:34.504 --> 00:18:36.854
+Go down one line to the objective.
+
+281
+00:18:37.464 --> 00:18:40.378
+What is the owner trying to get from
+today's kitchen?
+
+282
+00:18:40.943 --> 00:18:42.367
+Profit per day.
+
+283
+00:18:42.954 --> 00:18:47.269
+Each dozen bagels contributes eight
+dollars and each dozen croissants
+
+284
+00:18:47.270 --> 00:18:49.168
+contributes twelve dollars.
+
+285
+00:18:49.778 --> 00:18:53.980
+Multiply those amounts by their decision
+variables and add them.
+
+286
+00:18:54.590 --> 00:18:56.330
+Write the word maximize.
+
+287
+00:18:56.940 --> 00:19:00.757
+If a different paragraph asked you to
+minimize transport cost,
+
+288
+00:19:00.758 --> 00:19:04.464
+you would write minimize and use the costs
+from that paragraph.
+
+289
+00:19:05.052 --> 00:19:08.869
+The wording of the business problem
+determines the objective.
+
+290
+00:19:11.486 --> 00:19:13.229
+Now look at the resource rows.
+
+291
+00:19:13.810 --> 00:19:15.446
+Read the first one aloud.
+
+292
+00:19:16.048 --> 00:19:20.567
+One hour for each dozen bagels plus two
+hours for each dozen croissants
+
+293
+00:19:20.568 --> 00:19:22.526
+must fit into forty hours.
+
+294
+00:19:23.107 --> 00:19:26.077
+You can enter the two directly from the
+recipe.
+
+295
+00:19:26.615 --> 00:19:28.465
+The oven row counts trays.
+
+296
+00:19:29.003 --> 00:19:30.832
+The butter row counts pounds.
+
+297
+00:19:31.371 --> 00:19:35.653
+The bagel demand row counts dozens the
+bakery expects to sell.
+
+298
+00:19:36.212 --> 00:19:39.376
+Check the unit on both sides of every
+inequality.
+
+299
+00:19:39.936 --> 00:19:43.874
+That is how I can tell which sentence of
+the case each row represents.
+
+300
+00:19:46.431 --> 00:19:48.996
+What's the last line below the four
+resource limits?
+
+301
+00:19:49.482 --> 00:19:51.678
+The domain of the decision variables.
+
+302
+00:19:52.163 --> 00:19:54.495
+The bakery can make zero dozen of a
+product,
+
+303
+00:19:54.496 --> 00:19:56.148
+or a positive quantity.
+
+304
+00:19:56.672 --> 00:19:58.480
+It cannot make negative bagels.
+
+305
+00:19:58.984 --> 00:20:01.568
+This particular model allows partial
+dozens,
+
+306
+00:20:01.569 --> 00:20:03.376
+as the note under the model says.
+
+307
+00:20:03.901 --> 00:20:07.786
+If you leave off the domain, a calculation
+could consider choices that the
+
+308
+00:20:07.787 --> 00:20:09.673
+business could never implement.
+
+309
+00:20:10.158 --> 00:20:13.014
+Before handing in your formulation, check
+the variables,
+
+310
+00:20:13.015 --> 00:20:16.882
+objective, resource limits with units, and
+that final sign line.
+
+311
+00:20:19.445 --> 00:20:22.690
+For the other linear programming question,
+look at the figure just before
+
+312
+00:20:22.691 --> 00:20:24.802
+slides seventeen and eighteen.
+
+313
+00:20:25.310 --> 00:20:27.988
+The shaded area contains the possible
+plans.
+
+314
+00:20:28.536 --> 00:20:32.493
+Follow a line of constant profit as it
+moves toward higher profit.
+
+315
+00:20:33.041 --> 00:20:36.753
+In this bakery picture the last point it
+touches is the corner at twenty
+
+316
+00:20:36.754 --> 00:20:39.515
+dozen bagels and ten dozen croissants.
+
+317
+00:20:40.042 --> 00:20:42.355
+You don't have to try every point inside.
+
+318
+00:20:42.863 --> 00:20:46.597
+The conceptual question is where an
+optimal plan can be found.
+
+319
+00:20:47.104 --> 00:20:50.879
+For this bounded linear problem, at least
+one corner is optimal.
+
+320
+00:20:53.497 --> 00:20:58.346
+Slide seventeen shows the solver's answer
+and which limits are used up.
+
+321
+00:20:58.935 --> 00:21:02.183
+The following slide explores an extra
+resource.
+
+322
+00:21:02.795 --> 00:21:06.280
+Those pages let you check the picture if
+you're interested.
+
+323
+00:21:06.892 --> 00:21:10.986
+Bring it back to the review: could you
+pick the method when the owner asks
+
+324
+00:21:10.987 --> 00:21:14.612
+a question, write a formal model from a
+paragraph,
+
+325
+00:21:14.613 --> 00:21:18.121
+and recognize a corner as a place to find
+the optimum?
+
+326
+00:21:18.733 --> 00:21:22.876
+If the missing piece is the formulation,
+go back to slide ten.
+
+327
+00:21:23.489 --> 00:21:25.866
+That's the short answer we talked about.
+
+328
+00:21:28.529 --> 00:21:32.208
+Now go to the inventory part of your
+practice materials.
+
+329
+00:21:32.799 --> 00:21:36.864
+What does a manager need from the economic
+order quantity model?
+
+330
+00:21:37.477 --> 00:21:39.657
+A repeatable replenishment plan.
+
+331
+00:21:40.248 --> 00:21:44.312
+How much do we buy each time, and how
+often does that send us back to the
+
+332
+00:21:44.313 --> 00:21:45.358
+supplier?
+
+333
+00:21:45.948 --> 00:21:50.581
+With steady annual demand, a larger batch
+means fewer orders a year.
+
+334
+00:21:51.194 --> 00:21:53.965
+Look at the first EOQ practice question.
+
+335
+00:21:54.532 --> 00:21:57.144
+Before selecting statements about the
+optimum,
+
+336
+00:21:57.145 --> 00:22:00.869
+make sure you know what quantity the
+manager actually chooses.
+
+337
+00:22:03.563 --> 00:22:06.065
+Remember my banana example?
+
+338
+00:22:06.768 --> 00:22:11.223
+If I eat one a day and buy one every day,
+I have a fresh banana,
+
+339
+00:22:11.224 --> 00:22:13.674
+but I make a trip every day.
+
+340
+00:22:14.351 --> 00:22:17.426
+If I buy a whole bunch, I make fewer
+trips.
+
+341
+00:22:18.130 --> 00:22:20.892
+Some may turn dark before I get to them.
+
+342
+00:22:21.543 --> 00:22:26.910
+The personal inventory slide shows the
+same choice with a larger grocery
+
+343
+00:22:26.911 --> 00:22:27.850
+trip.
+
+344
+00:22:28.501 --> 00:22:32.434
+For a business, it costs something to
+place each order,
+
+345
+00:22:32.435 --> 00:22:37.856
+and extra inventory takes up space and
+ties up money until it sells.
+
+346
+00:22:40.508 --> 00:22:44.498
+Look at the two parts of total annual cost
+at the top of the handout.
+
+347
+00:22:45.114 --> 00:22:49.423
+Imagine moving to the right on the graph
+by increasing the order size.
+
+348
+00:22:50.038 --> 00:22:53.003
+Follow the ordering-cost curve with your
+finger.
+
+349
+00:22:53.596 --> 00:22:57.015
+Fewer orders means less annual ordering
+expense.
+
+350
+00:22:57.631 --> 00:22:59.934
+Now follow the holding-cost curve.
+
+351
+00:23:00.504 --> 00:23:04.357
+The stock level falls from one full batch
+to zero during the cycle,
+
+352
+00:23:04.358 --> 00:23:07.618
+so average cycle inventory is half the
+batch.
+
+353
+00:23:08.210 --> 00:23:10.764
+Bigger batches raise that second cost.
+
+354
+00:23:11.334 --> 00:23:14.869
+The total curve adds those two heights at
+each order size.
+
+355
+00:23:17.494 --> 00:23:20.442
+Where is the lowest point on the
+total-cost curve?
+
+356
+00:23:21.073 --> 00:23:25.400
+Look straight down from it to the crossing
+of ordering and holding costs.
+
+357
+00:23:25.985 --> 00:23:28.722
+The slide gives you a quick numerical
+check.
+
+358
+00:23:29.353 --> 00:23:33.656
+At three hundred units per order, each
+cost is twenty-four hundred dollars
+
+359
+00:23:33.657 --> 00:23:34.709
+per year.
+
+360
+00:23:35.317 --> 00:23:38.171
+It's the two annual totals that are equal.
+
+361
+00:23:38.779 --> 00:23:43.223
+A fixed fee for placing one order and a
+fee for storing one unit for one
+
+362
+00:23:43.224 --> 00:23:45.679
+year even have different units.
+
+363
+00:23:46.264 --> 00:23:49.866
+Keep that distinction when you answer the
+practice question.
+
+364
+00:23:52.553 --> 00:23:56.092
+If you want to check why the two totals
+meet at the minimum,
+
+365
+00:23:56.093 --> 00:24:01.238
+this is the nonnegative-square argument I
+pointed out in class.
+
+366
+00:24:01.926 --> 00:24:06.788
+As batch size changes, one cost scales
+inversely with it and the other
+
+367
+00:24:06.789 --> 00:24:08.419
+scales directly.
+
+368
+00:24:09.056 --> 00:24:11.042
+Their product stays fixed.
+
+369
+00:24:11.679 --> 00:24:16.060
+Their sum reaches its lower bound when the
+two costs are equal.
+
+370
+00:24:16.697 --> 00:24:19.751
+That's the result to remember for steady
+demand,
+
+371
+00:24:19.752 --> 00:24:24.845
+a fixed cost per order, and a constant
+holding cost per unit in the basic
+
+372
+00:24:24.846 --> 00:24:26.858
+unconstrained model.
+
+373
+00:24:29.449 --> 00:24:31.631
+Return to Question Two, part one.
+
+374
+00:24:32.146 --> 00:24:35.089
+Try your selections before opening the
+explanation.
+
+375
+00:24:35.604 --> 00:24:39.021
+Does equality refer to annual ordering and
+holding costs?
+
+376
+00:24:39.597 --> 00:24:40.338
+Yes.
+
+377
+00:24:40.853 --> 00:24:44.661
+Does average inventory equal the entire
+replenishment quantity?
+
+378
+00:24:45.176 --> 00:24:47.893
+Trace one order from a full shelf down to
+zero.
+
+379
+00:24:48.407 --> 00:24:50.733
+The time average is half that quantity.
+
+380
+00:24:51.248 --> 00:24:55.097
+The explanation also connects the minimum
+to a zero derivative.
+
+381
+00:24:55.632 --> 00:24:59.233
+For review, make sure you can describe the
+crossing and what is minimized
+
+382
+00:24:59.234 --> 00:25:00.222
+in words.
+
+383
+00:25:00.757 --> 00:25:02.877
+That gives you a way to check each
+statement.
+
+384
+00:25:05.447 --> 00:25:07.523
+Move down to the next practice question.
+
+385
+00:25:08.042 --> 00:25:10.311
+Suppose total demand next year doubles.
+
+386
+00:25:10.792 --> 00:25:14.752
+The ordering cost per order and holding
+cost per unit both stay the same.
+
+387
+00:25:15.232 --> 00:25:18.251
+By what factor does the economic order
+quantity change?
+
+388
+00:25:18.770 --> 00:25:21.461
+Choose your answer before you open the
+explanation.
+
+389
+00:25:21.980 --> 00:25:24.614
+Look at where annual demand appears in the
+formula.
+
+390
+00:25:25.133 --> 00:25:27.862
+If you remember the square root outside
+the expression,
+
+391
+00:25:27.863 --> 00:25:31.764
+you can answer the question without
+entering a particular year's demand or
+
+392
+00:25:31.765 --> 00:25:33.631
+doing a long calculation.
+
+393
+00:25:41.523 --> 00:25:44.290
+Check the formula in the concept notes.
+
+394
+00:25:44.995 --> 00:25:49.195
+Doubling the demand term multiplies the
+order size by the square root of
+
+395
+00:25:49.196 --> 00:25:50.025
+two,
+
+396
+00:25:50.026 --> 00:25:52.266
+about one point four one.
+
+397
+00:25:52.870 --> 00:25:56.216
+I also asked what happens if demand
+triples.
+
+398
+00:25:56.845 --> 00:26:01.624
+Keep those same two costs fixed and the
+multiplier becomes the square root
+
+399
+00:26:01.625 --> 00:26:02.732
+of three.
+
+400
+00:26:03.411 --> 00:26:08.317
+You can close the inventory question when
+you can explain these two ideas:
+
+401
+00:26:08.318 --> 00:26:12.947
+where ordering and holding costs meet, and
+how the square root changes the
+
+402
+00:26:12.948 --> 00:26:14.860
+response to demand.
+
+403
+00:26:17.504 --> 00:26:20.457
+Here is the queueing handout we used in
+class.
+
+404
+00:26:21.105 --> 00:26:26.123
+On the first page you'll see the diagram
+and the single-barista example.
+
+405
+00:26:26.746 --> 00:26:30.060
+Find the two rates before looking at the
+formula table.
+
+406
+00:26:30.707 --> 00:26:33.756
+One is how many customers arrive per hour.
+
+407
+00:26:34.356 --> 00:26:38.629
+The other is how many that server can
+handle per hour while busy.
+
+408
+00:26:39.229 --> 00:26:42.974
+Compare the same kind of work over the
+same time period.
+
+409
+00:26:43.598 --> 00:26:48.279
+A cashier taking orders and a barista
+finishing drinks can face different
+
+410
+00:26:48.280 --> 00:26:49.864
+capacity limits.
+
+411
+00:26:52.478 --> 00:26:54.498
+Find Quiz One in the slide deck.
+
+412
+00:26:55.066 --> 00:26:57.381
+Its heading is Think Before You Calculate.
+
+413
+00:26:57.949 --> 00:27:00.726
+If the arrival rate is greater than the
+service rate,
+
+414
+00:27:00.727 --> 00:27:02.894
+what happens to the queue over time?
+
+415
+00:27:03.462 --> 00:27:05.608
+Read the alternatives and pick one.
+
+416
+00:27:06.177 --> 00:27:10.132
+What would convince you that a line is
+building up persistently rather
+
+417
+00:27:10.133 --> 00:27:12.069
+than looking long for a few minutes?
+
+418
+00:27:12.658 --> 00:27:15.541
+Leave your formula table closed for this
+question.
+
+419
+00:27:16.046 --> 00:27:19.876
+I want you to reason about how much work
+the system is asked to do.
+
+420
+00:27:28.553 --> 00:27:31.390
+Think about the Starbucks at Livingston.
+
+421
+00:27:32.093 --> 00:27:36.580
+Students and faculty can walk in together
+between classes.
+
+422
+00:27:37.282 --> 00:27:40.850
+You might see ten people arrive almost at
+once.
+
+423
+00:27:41.553 --> 00:27:46.499
+Even a store that can handle its average
+demand can have a line at that
+
+424
+00:27:46.500 --> 00:27:47.553
+moment.
+
+425
+00:27:48.283 --> 00:27:50.661
+Look at the clusters on the slide.
+
+426
+00:27:51.364 --> 00:27:56.906
+The line can clear in the quieter
+intervals if there is enough capacity.
+
+427
+00:27:57.581 --> 00:28:02.932
+Quiz One adds a stronger condition:
+arrivals keep coming faster than
+
+428
+00:28:02.933 --> 00:28:05.041
+service can be completed.
+
+429
+00:28:05.771 --> 00:28:07.851
+Now go back to the question.
+
+430
+00:28:10.447 --> 00:28:12.523
+Now check your answer against the slide.
+
+431
+00:28:13.023 --> 00:28:16.098
+With a persistently higher arrival rate
+than service capacity and
+
+432
+00:28:16.099 --> 00:28:19.022
+customers staying in line, the answer is
+B.
+
+433
+00:28:19.541 --> 00:28:20.752
+Work accumulates.
+
+434
+00:28:21.252 --> 00:28:24.634
+For the single-server model to have a
+finite steady-state average,
+
+435
+00:28:24.635 --> 00:28:27.654
+the service rate must be strictly greater
+than arrivals.
+
+436
+00:28:28.154 --> 00:28:32.537
+Equal rates leave no average spare
+capacity to recover from random bursts.
+
+437
+00:28:33.037 --> 00:28:36.671
+If that condition fails, address the
+capacity or demand first.
+
+438
+00:28:37.170 --> 00:28:40.995
+A steady-state waiting-time formula cannot
+give this manager a meaningful
+
+439
+00:28:40.996 --> 00:28:42.015
+answer yet.
+
+440
+00:28:44.546 --> 00:28:47.329
+Go back to page two of your handout.
+
+441
+00:28:48.068 --> 00:28:52.582
+Those blanks walk you through utilization,
+people in the system,
+
+442
+00:28:52.582 --> 00:28:54.372
+and waiting time.
+
+443
+00:28:55.111 --> 00:28:59.995
+You can fill them in and check your work
+against the lecture slides.
+
+444
+00:29:00.705 --> 00:29:05.334
+The conceptual queue question I emphasized
+for the final is Quiz
+
+445
+00:29:05.335 --> 00:29:06.413
+One.
+
+446
+00:29:07.123 --> 00:29:10.446
+Can this service point keep up in the
+first place?
+
+447
+00:29:11.156 --> 00:29:15.700
+For the other two topics, return to slide
+ten for the bakery
+
+448
+00:29:15.701 --> 00:29:20.612
+formulation and to the EOQ crossing and
+demand question for
+
+449
+00:29:20.613 --> 00:29:22.346
+inventory.
+
+450
+00:29:25.428 --> 00:29:27.178
+Here is your attendance question.
+
+451
+00:29:27.678 --> 00:29:30.870
+A bakery has sales records for the last
+several Saturdays.
+
+452
+00:29:31.350 --> 00:29:33.850
+The owner wants a forecast for next
+Saturday.
+
+453
+00:29:34.331 --> 00:29:37.041
+Would you start with time series analysis
+or regression,
+
+454
+00:29:37.042 --> 00:29:37.888
+and why?
+
+455
+00:29:38.408 --> 00:29:41.677
+Now the same owner opens another bakery
+across town.
+
+456
+00:29:42.177 --> 00:29:44.465
+That location has no sales history yet.
+
+457
+00:29:44.984 --> 00:29:48.138
+You do know the size and location of
+comparable stores.
+
+458
+00:29:48.618 --> 00:29:50.811
+Would you keep your first method or change
+it?
+
+459
+00:29:51.292 --> 00:29:53.984
+Tell me which piece of information changed
+your answer.
+
+460
+00:29:54.503 --> 00:29:56.175
+No calculation is needed.
