@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 05: Cloud, APIs &amp; Third Parties | Chenhao Zhou</title>
+  <meta name="description" content="Module 05 of Cybersecurity Governance, Risk and AI Controls for Business: scoping SaaS vendor APIs, dual change approval workshop, and retiring temporary vendor keys at contract end.">
+  <meta name="theme-color" content="#16324f">
+  <link rel="icon" href="../images/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/course.css">
+</head>
+<body data-module="m05">
+
+<nav class="topnav" aria-label="Site navigation">
+  <div class="topnav-inner">
+    <a href="../index.html" class="topnav-brand">
+      <img src="../images/profile.jpg" alt="Chenhao Zhou">
+      <span>Chenhao Zhou<small>Teaching &amp; Open Courseware</small></span>
+    </a>
+    <div class="topnav-links">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../teaching.html" class="active">Teaching</a>
+      <a href="../professional.html">Professional</a>
+      <a href="../cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <div class="course-crumb">
+      <a href="index.html">Cybersecurity Governance &amp; AI Controls</a>
+      <span class="sep">/</span>
+      <strong>Module 05 of 12: Cloud, APIs &amp; Third Parties</strong>
+    </div>
+    <div class="course-bar-right">
+      <div class="course-bar-progress">
+        <span data-progress-pct>0%</span>
+        <div class="mini-track"><div class="mini-fill" data-progress-fill></div></div>
+      </div>
+      <div class="bar-nav">
+        <a href="m04.html" class="bar-btn">Prev: Module 04</a>
+        <a href="m06.html" class="bar-btn">Next: Module 06</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lms-shell">
+  <aside class="course-rail" aria-label="Module navigation">
+    <div class="rail-card">
+      <div class="rail-title"><span>Course Progress</span><span data-progress-pct>0%</span></div>
+      <div class="progress-summary"><span data-progress-text>0 of 12 modules completed</span></div>
+      <div class="progress-track"><div class="progress-fill" data-progress-fill></div></div>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">12 Course Modules</div>
+      <ul class="rail-modules">
+        <li><a href="m01.html"><span class="mod-dot" data-mod-dot="m01">1</span><span>Governance &amp; Business Risk</span></a></li>
+        <li><a href="m02.html"><span class="mod-dot" data-mod-dot="m02">2</span><span>Identity &amp; Employee Lifecycle</span></a></li>
+        <li><a href="m03.html"><span class="mod-dot" data-mod-dot="m03">3</span><span>Database Security &amp; RBAC</span></a></li>
+        <li><a href="m04.html"><span class="mod-dot" data-mod-dot="m04">4</span><span>Networks &amp; Service Maps</span></a></li>
+        <li><a href="m05.html" class="current"><span class="mod-dot" data-mod-dot="m05">5</span><span>Cloud, APIs &amp; Third Parties</span></a></li>
+        <li><a href="m06.html"><span class="mod-dot" data-mod-dot="m06">6</span><span>Monitoring &amp; Audit Evidence</span></a></li>
+        <li><a href="m07.html"><span class="mod-dot" data-mod-dot="m07">7</span><span>Incident &amp; Continuity</span></a></li>
+        <li><a href="m08.html"><span class="mod-dot" data-mod-dot="m08">8</span><span>Enterprise GenAI Governance</span></a></li>
+        <li><a href="assurance.html#m09"><span class="mod-dot" data-mod-dot="m09">9</span><span>Privacy &amp; Data Stewardship</span></a></li>
+        <li><a href="assurance.html#m10"><span class="mod-dot" data-mod-dot="m10">10</span><span>Control Testing (SOC 2)</span></a></li>
+        <li><a href="assurance.html#m11"><span class="mod-dot" data-mod-dot="m11">11</span><span>Security Economics &amp; Contracts</span></a></li>
+        <li><a href="assurance.html#m12"><span class="mod-dot" data-mod-dot="m12">12</span><span>Board Decision Capstone</span></a></li>
+      </ul>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">In This Lesson</div>
+      <ul class="rail-toc">
+        <li><a href="#objectives">Learning Objectives</a></li>
+        <li><a href="#shared">5.1 Cloud Shared Responsibility &amp; APIs</a></li>
+        <li><a href="#workshop">5.2 Change Approval Workshop</a></li>
+        <li><a href="#quiz">5.3 Self-Check Quiz</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main-col">
+    <article class="sheet">
+      <header class="lesson-header">
+        <div class="lesson-kicker">Module 05 · Operations · Enterprise Software</div>
+        <h1>Cloud, APIs &amp; Third Parties</h1>
+        <p class="lesson-subtitle">Scope an external SaaS vendor integration, decide which data fields its API may read, enforce dual change approval, and retire temporary permissions automatically when the contract ends.</p>
+        <div class="lesson-meta-bar">
+          <span>Study &amp; workshop time: 45 min</span>
+          <span>Core principles: Shared Responsibility · API Least Privilege · Offboarding</span>
+        </div>
+      </header>
+
+      <section class="lesson-section" id="objectives">
+        <div class="callout objectives">
+          <div class="callout-title">Learning Objectives</div>
+          <ol>
+            <li>Explain the <strong>Cloud Shared Responsibility Model</strong>—why outsourcing software hosting never outsources data accountability.</li>
+            <li>Scope a third-party SaaS API token strictly to required aggregated data rather than raw customer PII or write rights.</li>
+            <li>Design a <strong>Change Approval &amp; Vendor Offboarding</strong> workflow so pilot tokens expire cleanly at contract end.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="shared">
+        <h2>5.1 Class Notes: Outsourcing Hosting Does Not Outsource Accountability</h2>
+        <p>Modern businesses run on dozens of cloud SaaS integrations—demand-forecasting analytics, payroll processors, CRM plug-ins, and AI copilot APIs. Under the <strong>Shared Responsibility Model</strong>, the cloud provider secures physical data centers and underlying hardware, while <strong>your company remains 100% accountable</strong> for who holds API keys, which customer columns an integration reads, and whether access is shut off when a pilot ends.</p>
+        <p>Three practical governance checks stop most third-party breaches before integration goes live:</p>
+        <ul>
+          <li><strong>Minimum-Scope API Tokens:</strong> A forecasting vendor needs daily SKU-level sales counts—never write access to your ERP and never raw customer addresses or SSNs.</li>
+          <li><strong>Change Approval (Business Owner + Security):</strong> Production data-feed changes require documented business justification and two-party sign-off before keys are issued.</li>
+          <li><strong>Automated Token Expiration &amp; Offboarding:</strong> Every 6-month pilot key carries a hard expiration date tied to procurement's contract calendar.</li>
+        </ul>
+      </section>
+
+      <section class="lesson-section" id="workshop">
+        <h2>5.2 Interactive Workshop: SaaS Vendor Scoping &amp; Change Approval</h2>
+        <p><strong>Scenario:</strong> Supply Chain Planning wants to run a 6-month pilot with <em>ForecastIQ</em>, an external cloud SaaS analytics vendor that predicts weekly SKU demand. Configure the integration policy below, then submit the Change Request for Governance Review.</p>
+
+        <div class="activity-card" id="vendor-workshop">
+          <div class="activity-body">
+            <div class="ctrl-group" style="max-width:460px; margin-bottom:14px;">
+              <label class="ctrl-label" for="vnd-scope">API Permission Scope Granted to ForecastIQ</label>
+              <select id="vnd-scope" class="select-input">
+                <option value="full_rw">Full ERP Read + Write Access (Default Admin Key)</option>
+                <option value="pii_read">Read-Only Full Customer Orders (Includes Names, Emails &amp; Addresses)</option>
+                <option value="agg_ro">Read-Only Aggregated Daily SKU Sales View (Zero Customer PII)</option>
+              </select>
+            </div>
+
+            <div class="compare-grid" style="margin-bottom:16px;">
+              <label class="toggle-card"><input type="checkbox" id="vnd-expiry"><span><span class="toggle-title">Set 180-Day Auto-Expiring API Token</span><span class="toggle-desc">Key expires automatically at the end of the 6-month pilot.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="vnd-dual"><span><span class="toggle-title">Require Dual Change Approval</span><span class="toggle-desc">Both Supply Chain VP and Security Review sign off before go-live.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="vnd-offboard"><span><span class="toggle-title">Add Contract-End Offboarding Checklist</span><span class="toggle-desc">Procurement triggers key revocation and vendor data-deletion certificate.</span></span></label>
+            </div>
+
+            <div class="btn-row" style="margin-bottom:12px;">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-vendor-eval">Submit Change Request for Review</button>
+            </div>
+            <div id="vendor-eval-out" class="callout hidden"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="quiz">
+        <h2>5.3 Self-Check Quiz</h2>
+        <div class="quiz-box" data-quiz="m05">
+          <div class="quiz-head">
+            <h3 style="margin:0;">Check Your Understanding (Module 05)</h3>
+            <span class="quiz-score" data-quiz-score>Not graded yet</span>
+          </div>
+
+          <div class="quiz-q" data-answer="a" data-ok="Under the Shared Responsibility Model, the customer firm always governs its own data classifications, access scopes, and API keys." data-no="Cloud vendors secure the underlying infrastructure, but your firm remains responsible for data access policies and API token governance.">
+            <div class="quiz-prompt">1. If a company grants a cloud vendor an overly broad admin API key and customer data leaks, who is accountable under the Cloud Shared Responsibility Model?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m05q1" value="a"><span>The customer company that configured and approved the over-broad API scope</span></label>
+              <label class="quiz-opt"><input type="radio" name="m05q1" value="b"><span>Only the physical cloud data-center landlord</span></label>
+              <label class="quiz-opt"><input type="radio" name="m05q1" value="c"><span>Nobody — cloud contracts waive regulatory accountability</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="c" data-ok="A demand-forecasting pilot needs aggregated SKU sales counts, not customer PII or write permissions, and must expire at pilot end." data-no="Least privilege restricts the vendor strictly to read-only aggregated SKU sales with an automatic expiration date.">
+            <div class="quiz-prompt">2. Which API configuration best fits a 6-month SKU demand-forecasting SaaS pilot?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m05q2" value="a"><span>Permanent read/write ERP admin key so setup is fast</span></label>
+              <label class="quiz-opt"><input type="radio" name="m05q2" value="b"><span>Read-only full customer table including emails and home addresses</span></label>
+              <label class="quiz-opt"><input type="radio" name="m05q2" value="c"><span>Read-only aggregated daily SKU sales view with 180-day auto-expiration</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px;">
+            <button type="button" class="btn btn-primary btn-sm" data-quiz-check>Check answers</button>
+            <button type="button" class="btn btn-sm" data-quiz-reset>Reset quiz</button>
+          </div>
+        </div>
+      </section>
+
+      <nav class="lesson-pager" aria-label="Module navigation">
+        <a href="m04.html" class="pager-card">
+          <span class="pager-dir">Previous Module</span>
+          <span class="pager-title">Module 04: Networks &amp; Service Dependencies</span>
+        </a>
+        <a href="m06.html" class="pager-card">
+          <span class="pager-dir">Next Module</span>
+          <span class="pager-title">Module 06: Monitoring &amp; Audit Evidence</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Cybersecurity Governance, Risk &amp; AI Controls for Business · Module 05</span>
+    <span><a href="index.html">Course Home</a> · <a href="../teaching.html">Teaching Portfolio</a></span>
+  </div>
+</footer>
+
+<script src="js/course-core.js"></script>
+<script src="js/course-labs.js"></script>
+</body>
+</html>

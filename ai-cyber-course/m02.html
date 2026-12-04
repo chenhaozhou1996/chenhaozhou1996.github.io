@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 02: Identity &amp; the Employee Lifecycle | Chenhao Zhou</title>
+  <meta name="description" content="Module 02 of Cybersecurity Governance, Risk and AI Controls for Business: university payroll joiner-mover-leaver access review, separation of duties, and payment verification workshop.">
+  <meta name="theme-color" content="#16324f">
+  <link rel="icon" href="../images/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/course.css">
+</head>
+<body data-module="m02">
+
+<nav class="topnav" aria-label="Site navigation">
+  <div class="topnav-inner">
+    <a href="../index.html" class="topnav-brand">
+      <img src="../images/profile.jpg" alt="Chenhao Zhou">
+      <span>Chenhao Zhou<small>Teaching &amp; Open Courseware</small></span>
+    </a>
+    <div class="topnav-links">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../teaching.html" class="active">Teaching</a>
+      <a href="../professional.html">Professional</a>
+      <a href="../cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <div class="course-crumb">
+      <a href="index.html">Cybersecurity Governance &amp; AI Controls</a>
+      <span class="sep">/</span>
+      <strong>Module 02 of 12: Identity &amp; the Employee Lifecycle</strong>
+    </div>
+    <div class="course-bar-right">
+      <div class="course-bar-progress">
+        <span data-progress-pct>0%</span>
+        <div class="mini-track"><div class="mini-fill" data-progress-fill></div></div>
+      </div>
+      <div class="bar-nav">
+        <a href="m01.html" class="bar-btn">Prev: Module 01</a>
+        <a href="m03.html" class="bar-btn">Next: Module 03</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lms-shell">
+  <aside class="course-rail" aria-label="Module navigation">
+    <div class="rail-card">
+      <div class="rail-title"><span>Course Progress</span><span data-progress-pct>0%</span></div>
+      <div class="progress-summary"><span data-progress-text>0 of 12 modules completed</span></div>
+      <div class="progress-track"><div class="progress-fill" data-progress-fill></div></div>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">12 Course Modules</div>
+      <ul class="rail-modules">
+        <li><a href="m01.html"><span class="mod-dot" data-mod-dot="m01">1</span><span>Governance &amp; Business Risk</span></a></li>
+        <li><a href="m02.html" class="current"><span class="mod-dot" data-mod-dot="m02">2</span><span>Identity &amp; Employee Lifecycle</span></a></li>
+        <li><a href="m03.html"><span class="mod-dot" data-mod-dot="m03">3</span><span>Database Security &amp; RBAC</span></a></li>
+        <li><a href="m04.html"><span class="mod-dot" data-mod-dot="m04">4</span><span>Networks &amp; Service Maps</span></a></li>
+        <li><a href="m05.html"><span class="mod-dot" data-mod-dot="m05">5</span><span>Cloud, APIs &amp; Third Parties</span></a></li>
+        <li><a href="m06.html"><span class="mod-dot" data-mod-dot="m06">6</span><span>Monitoring &amp; Audit Evidence</span></a></li>
+        <li><a href="m07.html"><span class="mod-dot" data-mod-dot="m07">7</span><span>Incident &amp; Continuity</span></a></li>
+        <li><a href="m08.html"><span class="mod-dot" data-mod-dot="m08">8</span><span>Enterprise GenAI Governance</span></a></li>
+        <li><a href="assurance.html#m09"><span class="mod-dot" data-mod-dot="m09">9</span><span>Privacy &amp; Data Stewardship</span></a></li>
+        <li><a href="assurance.html#m10"><span class="mod-dot" data-mod-dot="m10">10</span><span>Control Testing (SOC 2)</span></a></li>
+        <li><a href="assurance.html#m11"><span class="mod-dot" data-mod-dot="m11">11</span><span>Security Economics &amp; Contracts</span></a></li>
+        <li><a href="assurance.html#m12"><span class="mod-dot" data-mod-dot="m12">12</span><span>Board Decision Capstone</span></a></li>
+      </ul>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">In This Lesson</div>
+      <ul class="rail-toc">
+        <li><a href="#objectives">Learning Objectives</a></li>
+        <li><a href="#jml">2.1 Joiner–Mover–Leaver Governance</a></li>
+        <li><a href="#sod">2.2 Separation of Duties &amp; MFA</a></li>
+        <li><a href="#tool">2.3 Interactive Access Review Lab</a></li>
+        <li><a href="#workshop">2.4 Payment Verification Workshop</a></li>
+        <li><a href="#quiz">2.5 Self-Check Quiz</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main-col">
+    <article class="sheet">
+      <header class="lesson-header">
+        <div class="lesson-kicker">Module 02 · Foundations · University Payroll</div>
+        <h1>Identity &amp; the Employee Lifecycle</h1>
+        <p class="lesson-subtitle">Follow a university staff member through hiring, internal transfer, and departure. Determine when each entitlement begins, changes, and expires—and defend payroll and accounts payable against impersonation fraud.</p>
+        <div class="lesson-meta-bar">
+          <span>Study &amp; workshop time: 45 min</span>
+          <span>Core controls: JML · SoD · MFA · Out-of-Band Callback</span>
+          <span>Setting: University Payroll &amp; AP</span>
+        </div>
+      </header>
+
+      <section class="lesson-section" id="objectives">
+        <div class="callout objectives">
+          <div class="callout-title">Learning Objectives</div>
+          <ol>
+            <li>Map employee entitlements across all three <strong>Joiner–Mover–Leaver (JML)</strong> lifecycle transitions.</li>
+            <li>Diagnose <strong>privilege creep</strong> (retaining old permissions after transfer) and <strong>orphan accounts</strong> (active logins after departure).</li>
+            <li>Enforce <strong>Separation of Duties (SoD)</strong> in payroll and accounts payable workflows so no single employee can both initiate and release funds.</li>
+            <li>Apply out-of-band verification to stop payroll diversion and Business Email Compromise (BEC) wire fraud.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="jml">
+        <h2>2.1 Class Notes: The Joiner–Mover–Leaver (JML) Lifecycle</h2>
+        <p>Most major business security failures do not start with a movie-style break-in—they start with a real employee account that was granted too much access, never trimmed after a job transfer, or left active after resignation. In 2021, Colonial Pipeline was shut down by a single leaked password on an old VPN account with no Multi-Factor Authentication (MFA).</p>
+
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Lifecycle Event</th><th>Business Trigger</th><th>Required Access Action</th><th>Common Failure Mode</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Joiner (Hire)</strong></td>
+                <td>HR creates employee record &amp; role code</td>
+                <td>Provision role-template access + mandatory MFA on Day 1</td>
+                <td>"Copy Sarah's permissions" — silently clones years of excess rights</td>
+              </tr>
+              <tr>
+                <td><strong>Mover (Transfer)</strong></td>
+                <td>Staff moves from Payroll to Grants Accounting</td>
+                <td>Grant new department permissions AND revoke old department access</td>
+                <td><strong>Privilege creep:</strong> employee accumulates conflicting rights across departments</td>
+              </tr>
+              <tr>
+                <td><strong>Leaver (Departure)</strong></td>
+                <td>Resignation, termination, or end of term</td>
+                <td>Disable SSO, VPN, ERP, and API keys on termination timestamp</td>
+                <td><strong>Orphan account:</strong> departed staff (or attackers) retain remote access</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="sod">
+        <h2>2.2 Separation of Duties (SoD) &amp; Verification Beyond Email</h2>
+        <p>In financial systems such as university payroll and vendor accounts payable, <strong>Separation of Duties</strong> splits sensitive transactions across two people: the specialist who prepares a payroll batch or updates vendor invoices cannot also be the approver who releases the bank wire. Even if one account is phished, the second independent approver stops the theft.</p>
+        <div class="callout case-study">
+          <div class="callout-title">Why Grammar Checks No Longer Catch Impersonation Fraud</div>
+          <p>Business Email Compromise (BEC) and fake direct-deposit change emails are consistently the highest-loss cybercrime category tracked by the FBI IC3. Modern Generative AI lets attackers draft flawless, polite university emails in seconds. Reliable business defense therefore relies on <strong>process controls</strong>: mandatory HR self-service portals behind MFA, and out-of-band phone verification using a previously recorded directory number before altering any bank routing detail.</p>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="tool">
+        <h2>2.3 Interactive Access Review Lab: University Payroll Lifecycle</h2>
+        <p>Follow <strong>Jordan Patel</strong> across three dates in the university directory. Select each lifecycle stage below, check ONLY the entitlements Jordan should hold at that stage, and click <strong>Run Access Audit</strong> to check for operational blockers, Separation-of-Duties conflicts, privilege creep, or orphan accounts.</p>
+
+        <div class="activity-card" id="jml-lab">
+          <div class="activity-tabs">
+            <button type="button" class="act-tab active" data-jml-stage="join">1. Joiner (Sept 1 Hire)</button>
+            <button type="button" class="act-tab" data-jml-stage="move">2. Mover (Jan 15 Transfer)</button>
+            <button type="button" class="act-tab" data-jml-stage="leave">3. Leaver (May 30 Departure)</button>
+          </div>
+          <div class="activity-body">
+            <h3 id="jml-stage-title" style="margin:0 0 8px; font-family:var(--serif); color:var(--navy-deep);"></h3>
+            <p id="jml-stage-desc" style="margin-bottom:16px;"></p>
+
+            <div class="compare-grid" style="margin-bottom:16px;">
+              <label class="toggle-card"><input type="checkbox" id="ent-vpn_mfa" checked><span><span class="toggle-title">University SSO + MFA</span><span class="toggle-desc">Core authenticated sign-in required for active staff.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="ent-timecard" checked><span><span class="toggle-title">Timecard Read Access</span><span class="toggle-desc">Needed by Payroll Specialists to audit hourly logs.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="ent-pay_prep" checked><span><span class="toggle-title">Payroll Batch Entry</span><span class="toggle-desc">Creates biweekly pay batches inside Payroll Dept.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="ent-bank_release"><span><span class="toggle-title">Bank Wire Release (Approver)</span><span class="toggle-desc">Final Treasury approval to disburse payroll funds.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="ent-grant_admin"><span><span class="toggle-title">Sponsored Grants Admin</span><span class="toggle-desc">Approves research grant budgets in Grants Accounting.</span></span></label>
+            </div>
+
+            <div class="btn-row" style="margin-bottom:12px;">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-jml-audit">Run Access Audit</button>
+            </div>
+            <div id="jml-audit-out" class="callout hidden"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="workshop">
+        <h2>2.4 Interactive Workshop: Payment &amp; Direct-Deposit Verification</h2>
+        <p>Inspect three incoming requests to University Payroll and Accounts Payable. Click suspicious sender domains or bypass cues directly inside each message to examine forensic indicators, then choose the appropriate business action.</p>
+
+        <div class="activity-card" id="payment-workshop">
+          <div class="activity-tabs" id="pay-tabs"></div>
+          <div class="activity-body">
+            <div class="email-mock">
+              <div class="email-head">
+                <div><strong>From:</strong> <span id="pay-from"></span></div>
+                <div><strong>To:</strong> <span id="pay-to"></span></div>
+                <div><strong>Subject:</strong> <span id="pay-subj"></span></div>
+              </div>
+              <div class="email-content" id="pay-body"></div>
+            </div>
+
+            <div class="callout" style="margin:0 0 14px;">
+              <div class="callout-title">Forensic Clue Inspector</div>
+              <p id="pay-clue"></p>
+            </div>
+
+            <div class="btn-row" style="margin-bottom:14px;">
+              <button type="button" class="btn btn-sm" id="btn-pay-reveal">Highlight all clues</button>
+              <button type="button" class="btn btn-teal btn-sm" data-pay-act="approve">Process Normally</button>
+              <button type="button" class="btn btn-danger btn-sm" data-pay-act="verify">Hold &amp; Verify Out-of-Band / Reject</button>
+            </div>
+            <div id="pay-verdict" class="callout hidden"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="quiz">
+        <h2>2.5 Self-Check Quiz</h2>
+        <div class="quiz-box" data-quiz="m02">
+          <div class="quiz-head">
+            <h3 style="margin:0;">Check Your Understanding (Module 02)</h3>
+            <span class="quiz-score" data-quiz-score>Not graded yet</span>
+          </div>
+
+          <div class="quiz-q" data-answer="b" data-ok="Retaining old Payroll rights after moving to Grants Accounting is classic privilege creep and creates cross-department risk." data-no="Accumulating old permissions after internal job transfers is called privilege creep.">
+            <div class="quiz-prompt">1. Jordan transfers from Payroll to Grants Accounting and keeps old Payroll Batch Entry rights for six months. What governance failure occurred?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m02q1" value="a"><span>Denial of service</span></label>
+              <label class="quiz-opt"><input type="radio" name="m02q1" value="b"><span>Privilege creep due to missing Mover revocation</span></label>
+              <label class="quiz-opt"><input type="radio" name="m02q1" value="c"><span>Encrypted backup latency</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="a" data-ok="Separation of Duties prevents a single compromised or dishonest employee from both initiating and releasing funds." data-no="Splitting batch preparation from final bank-wire release enforces Separation of Duties.">
+            <div class="quiz-prompt">2. Why should a Payroll Specialist who prepares biweekly pay batches NOT also hold Bank Wire Release approval?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m02q2" value="a"><span>To enforce Separation of Duties so no single person can both create and disburse funds</span></label>
+              <label class="quiz-opt"><input type="radio" name="m02q2" value="b"><span>Because payroll software cannot support more than one permission per login</span></label>
+              <label class="quiz-opt"><input type="radio" name="m02q2" value="c"><span>To reduce email server bandwidth</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="c" data-ok="Out-of-band phone verification using a previously stored directory number breaks the attacker's control over the email channel." data-no="Replying to the email or calling a phone number inside the email only reaches the attacker; always call a previously known directory number.">
+            <div class="quiz-prompt">3. A vendor emails politely asking Accounts Payable to wire $64,000 to a new bank routing number today. What is the strongest verification control?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m02q3" value="a"><span>Check the email for spelling errors; if grammar is clean, process the wire</span></label>
+              <label class="quiz-opt"><input type="radio" name="m02q3" value="b"><span>Reply to the email asking the sender to confirm</span></label>
+              <label class="quiz-opt"><input type="radio" name="m02q3" value="c"><span>Call the vendor's previously verified contact number on file before altering bank details</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px;">
+            <button type="button" class="btn btn-primary btn-sm" data-quiz-check>Check answers</button>
+            <button type="button" class="btn btn-sm" data-quiz-reset>Reset quiz</button>
+          </div>
+        </div>
+      </section>
+
+      <nav class="lesson-pager" aria-label="Module navigation">
+        <a href="m01.html" class="pager-card">
+          <span class="pager-dir">Previous Module</span>
+          <span class="pager-title">Module 01: Governance &amp; Business Risk</span>
+        </a>
+        <a href="m03.html" class="pager-card">
+          <span class="pager-dir">Next Module</span>
+          <span class="pager-title">Module 03: Database Security &amp; RBAC</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Cybersecurity Governance, Risk &amp; AI Controls for Business · Module 02</span>
+    <span><a href="index.html">Course Home</a> · <a href="../teaching.html">Teaching Portfolio</a></span>
+  </div>
+</footer>
+
+<script src="js/course-core.js"></script>
+<script src="js/course-labs.js"></script>
+</body>
+</html>

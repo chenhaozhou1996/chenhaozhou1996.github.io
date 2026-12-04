@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 01: Governance &amp; Business Risk | Chenhao Zhou</title>
+  <meta name="description" content="Module 01 of Cybersecurity Governance, Risk and AI Controls for Business: retail risk register, asset ownership, ALE/ROSI investment calculator, live Python lab, and quiz.">
+  <meta name="theme-color" content="#16324f">
+  <link rel="icon" href="../images/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/course.css">
+</head>
+<body data-module="m01">
+
+<nav class="topnav" aria-label="Site navigation">
+  <div class="topnav-inner">
+    <a href="../index.html" class="topnav-brand">
+      <img src="../images/profile.jpg" alt="Chenhao Zhou">
+      <span>Chenhao Zhou<small>Teaching &amp; Open Courseware</small></span>
+    </a>
+    <div class="topnav-links">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../teaching.html" class="active">Teaching</a>
+      <a href="../professional.html">Professional</a>
+      <a href="../cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <div class="course-crumb">
+      <a href="index.html">Cybersecurity Governance &amp; AI Controls</a>
+      <span class="sep">/</span>
+      <strong>Module 01 of 12: Governance &amp; Business Risk</strong>
+    </div>
+    <div class="course-bar-right">
+      <div class="course-bar-progress">
+        <span data-progress-pct>0%</span>
+        <div class="mini-track"><div class="mini-fill" data-progress-fill></div></div>
+      </div>
+      <div class="bar-nav">
+        <a href="index.html" class="bar-btn">Course Home</a>
+        <a href="m02.html" class="bar-btn">Next: Module 02</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lms-shell">
+  <aside class="course-rail" aria-label="Module navigation">
+    <div class="rail-card">
+      <div class="rail-title"><span>Course Progress</span><span data-progress-pct>0%</span></div>
+      <div class="progress-summary"><span data-progress-text>0 of 12 modules completed</span></div>
+      <div class="progress-track"><div class="progress-fill" data-progress-fill></div></div>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">12 Course Modules</div>
+      <ul class="rail-modules">
+        <li><a href="m01.html" class="current"><span class="mod-dot" data-mod-dot="m01">1</span><span>Governance &amp; Business Risk</span></a></li>
+        <li><a href="m02.html"><span class="mod-dot" data-mod-dot="m02">2</span><span>Identity &amp; Employee Lifecycle</span></a></li>
+        <li><a href="m03.html"><span class="mod-dot" data-mod-dot="m03">3</span><span>Database Security &amp; RBAC</span></a></li>
+        <li><a href="m04.html"><span class="mod-dot" data-mod-dot="m04">4</span><span>Networks &amp; Service Maps</span></a></li>
+        <li><a href="m05.html"><span class="mod-dot" data-mod-dot="m05">5</span><span>Cloud, APIs &amp; Third Parties</span></a></li>
+        <li><a href="m06.html"><span class="mod-dot" data-mod-dot="m06">6</span><span>Monitoring &amp; Audit Evidence</span></a></li>
+        <li><a href="m07.html"><span class="mod-dot" data-mod-dot="m07">7</span><span>Incident &amp; Continuity</span></a></li>
+        <li><a href="m08.html"><span class="mod-dot" data-mod-dot="m08">8</span><span>Enterprise GenAI Governance</span></a></li>
+        <li><a href="assurance.html#m09"><span class="mod-dot" data-mod-dot="m09">9</span><span>Privacy &amp; Data Stewardship</span></a></li>
+        <li><a href="assurance.html#m10"><span class="mod-dot" data-mod-dot="m10">10</span><span>Control Testing (SOC 2)</span></a></li>
+        <li><a href="assurance.html#m11"><span class="mod-dot" data-mod-dot="m11">11</span><span>Security Economics &amp; Contracts</span></a></li>
+        <li><a href="assurance.html#m12"><span class="mod-dot" data-mod-dot="m12">12</span><span>Board Decision Capstone</span></a></li>
+      </ul>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">In This Lesson</div>
+      <ul class="rail-toc">
+        <li><a href="#objectives">Learning Objectives</a></li>
+        <li><a href="#register">1.1 Building a Risk Register</a></li>
+        <li><a href="#economics">1.2 Quantifying Loss (ALE &amp; ROSI)</a></li>
+        <li><a href="#tool">1.3 Interactive Investment Calculator</a></li>
+        <li><a href="#python-lab">1.4 Companion Python Lab</a></li>
+        <li><a href="#quiz">1.5 Self-Check Quiz</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main-col">
+    <article class="sheet">
+      <header class="lesson-header">
+        <div class="lesson-kicker">Module 01 · Foundations · Retail Operations</div>
+        <h1>Governance &amp; Business Risk</h1>
+        <p class="lesson-subtitle">A regional retailer has one security budget and three vulnerable business processes. Identify each asset, estimate expected annual loss, assign an accountable business owner, and defend a prioritized budget to leadership.</p>
+        <div class="lesson-meta-bar">
+          <span>Study &amp; lab time: 45 min</span>
+          <span>Prerequisites: Spreadsheet tables &amp; averages</span>
+          <span>Deliverable: Prioritized Retail Risk Register</span>
+        </div>
+      </header>
+
+      <section class="lesson-section" id="objectives">
+        <div class="callout objectives">
+          <div class="callout-title">Learning Objectives</div>
+          <ol>
+            <li>Construct a managerial <strong>Risk Register</strong> linking a business process, asset, vulnerability, CIA impact, and named business owner.</li>
+            <li>Explain why a <strong>business executive</strong>—not the IT helpdesk—owns business risk acceptance.</li>
+            <li>Compute <strong>Annualized Loss Expectancy (ALE = SLE &times; ARO)</strong> and <strong>Return on Security Investment (ROSI)</strong> to rank competing controls under a fixed budget.</li>
+            <li>Automate risk-register ranking using a short Python script runnable in the browser or Google Colab.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="register">
+        <h2>1.1 Class Notes: What Belongs in a Business Risk Register</h2>
+        <p>Security budgets are never unlimited. Before buying any software tool, a business manager builds a <strong>Risk Register</strong>—a structured decision table that translates vague technical worries into concrete business exposure across Confidentiality, Integrity, and Availability (the CIA Triad).</p>
+        <p>Every row in a defensible risk register answers five plain-English governance questions:</p>
+        <ol>
+          <li><strong>Business Process &amp; Asset:</strong> What revenue or operational process stops or leaks if compromised (e.g., POS store checkout, supplier invoice portal, online loyalty orders)?</li>
+          <li><strong>Primary CIA Impact:</strong> Does failure break <em>Confidentiality</em> (customer data leaked), <em>Integrity</em> (fraudulent bank routing altered), or <em>Availability</em> (registers offline during holiday rush)?</li>
+          <li><strong>Concrete Vulnerability:</strong> What fixable weakness exposes this process (e.g., no MFA on vendor portal, flat store network)?</li>
+          <li><strong>Accountable Business Owner:</strong> Which VP or Director owns the P&amp;L impact and decides whether to fund the control or formally accept residual risk? IT implements controls; <strong>business leaders own risk</strong>.</li>
+          <li><strong>Quantified Exposure &amp; Control Cost:</strong> Expected annual loss before vs. after the proposed control.</li>
+        </ol>
+
+        <div class="callout case-study">
+          <div class="callout-title">Worked Business Case: Harborline Regional Retail (One Budget, Three Processes)</div>
+          <p>Harborline operates 24 retail stores and an online storefront. The CFO approves a <strong>$45,000</strong> annual security budget—not enough to fund every proposal ($64,000 combined). Three business processes show urgent gaps:</p>
+          <ul>
+            <li><strong>POS Store Checkout (VP Store Operations):</strong> Single-incident downtime/card loss = $400,000; likelihood = 0.60/yr (ALE = $240,000). Network segmentation + endpoint monitoring costs $28,000 and cuts loss by 60%.</li>
+            <li><strong>Supplier Invoice Portal (Corporate Controller):</strong> Single BEC/tampered-wire loss = $210,000; likelihood = 0.80/yr (ALE = $168,000). Mandatory MFA + callback verification costs $14,000 and cuts loss by 75%.</li>
+            <li><strong>Online Loyalty &amp; Orders (Director of E-Commerce):</strong> Single breach loss = $300,000; likelihood = 0.45/yr (ALE = $135,000). Web application firewall + bot protection costs $22,000 and cuts loss by 65%.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="economics">
+        <h2>1.2 Quantitative Model: ALE and ROSI</h2>
+        <p>Just as supply chain managers use expected-cost models to size safety stock, business security leaders quantify expected annual loss and return on controls using two transparent formulas:</p>
+
+        <div class="callout formula">
+          <div class="callout-title">Quantitative Risk &amp; Security Investment Formulas</div>
+          <div class="formula-eq">ALE = SLE &times; ARO &nbsp;&nbsp;|&nbsp;&nbsp; ROSI = ( (ALE<sub>before</sub> &minus; ALE<sub>after</sub>) &minus; Control Cost ) / Control Cost</div>
+          <div class="formula-note"><strong>SLE</strong> = Single Loss Expectancy (cost of one incident) &middot; <strong>ARO</strong> = Annual Rate of Occurrence (expected incidents per year) &middot; <strong>ALE</strong> = Annualized Loss Expectancy.</div>
+        </div>
+
+        <p>Notice the managerial discipline this creates: instead of funding whichever department argues loudest, the committee ranks controls by <strong>net annual loss avoided per dollar invested</strong> while staying inside the CFO's budget cap.</p>
+      </section>
+
+      <section class="lesson-section" id="tool">
+        <h2>1.3 Interactive Tool: Retail Risk Register &amp; Investment Calculator</h2>
+        <p>Use the live calculator below to test Harborline's $45,000 budget constraint. Toggle which controls to fund, adjust the CFO budget cap or loss-severity scale, and inspect the live Risk Register table, Before-vs.-After ALE chart, and Board recommendation.</p>
+
+        <div class="studio-box">
+          <div class="studio-head">
+            <h3>Investment Calculator: Harborline Retail Risk Portfolio</h3>
+            <span>Allocate one budget across three business processes</span>
+          </div>
+          <div class="studio-body">
+            <div class="studio-split">
+              <div class="ctrl-stack">
+                <div class="ctrl-group">
+                  <div class="ctrl-label"><label for="retail-budget">CFO Security Budget Cap</label><span class="ctrl-val" id="retail-budget-val">$45,000</span></div>
+                  <input type="range" id="retail-budget" min="15000" max="75000" step="5000" value="45000">
+                </div>
+                <div class="ctrl-group">
+                  <div class="ctrl-label"><label for="retail-scale">Loss Severity Stress Factor</label><span class="ctrl-val" id="retail-scale-val">100%</span></div>
+                  <input type="range" id="retail-scale" min="50" max="150" step="10" value="100">
+                </div>
+
+                <label class="toggle-card">
+                  <input type="checkbox" id="p-ap" checked>
+                  <span><span class="toggle-title">Fund Supplier Invoice Portal ($14,000)</span><span class="toggle-desc">Owner: Controller · MFA + callback wire check (75% loss reduction)</span></span>
+                </label>
+                <label class="toggle-card">
+                  <input type="checkbox" id="p-pos" checked>
+                  <span><span class="toggle-title">Fund POS Store Checkout ($28,000)</span><span class="toggle-desc">Owner: VP Store Ops · Network segmentation + EDR (60% reduction)</span></span>
+                </label>
+                <label class="toggle-card">
+                  <input type="checkbox" id="p-ecom">
+                  <span><span class="toggle-title">Fund Online Loyalty &amp; Orders ($22,000)</span><span class="toggle-desc">Owner: Dir. E-Commerce · WAF + credential defense (65% reduction)</span></span>
+                </label>
+              </div>
+
+              <div style="display:grid; gap:14px;">
+                <div class="kpi-grid">
+                  <div class="kpi-box"><div class="k-lbl">Unprotected ALE</div><div class="k-num bad" id="m1-kpi-ale0">$543,000</div></div>
+                  <div class="kpi-box"><div class="k-lbl">Residual ALE</div><div class="k-num good" id="m1-kpi-ale1">$273,000</div></div>
+                  <div class="kpi-box"><div class="k-lbl">Control Spend</div><div class="k-num" id="m1-kpi-spend">$42,000</div></div>
+                  <div class="kpi-box"><div class="k-lbl">Portfolio ROSI</div><div class="k-num good" id="m1-kpi-rosi">543%</div></div>
+                </div>
+
+                <div class="stage-card">
+                  <div class="stage-toolbar"><span>Portfolio Risk Exposure vs. Annual Security Spend</span></div>
+                  <canvas id="retail-risk-canvas" class="stage-canvas" data-w="760" data-h="275" aria-label="Retail risk ALE and ROSI chart"></canvas>
+                </div>
+
+                <div class="callout concept" style="margin:0;">
+                  <div class="callout-title">Executive Decision Note</div>
+                  <p id="retail-board-note"></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="data-table-wrap" style="margin:0;">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Business Process</th><th>Accountable Owner</th><th>Annual Exposure (ALE)</th><th>Control Cost</th><th>Funding Status &amp; ROSI</th></tr>
+                </thead>
+                <tbody id="retail-reg-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="python-lab">
+        <h2>1.4 Companion Lab Exercise: Automate Risk-Register Ranking in Python</h2>
+        <p>Run the short Python script below to rank Harborline's three processes by ROSI and automatically pick the best portfolio inside <code>BUDGET = 45_000</code>. Try raising <code>BUDGET</code> to <code>65_000</code> or doubling the E-Commerce <code>aro</code> to see when priorities flip.</p>
+
+        <div class="py-lab" data-py-lab="risk_register">
+          <div class="py-header">
+            <div class="py-header-left">
+              <h3>Lab 01 Python: Retail Risk Register &amp; Budget Ranker</h3>
+              <span class="engine-badge" data-py-badge>Starting Python engine...</span>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-teal btn-sm" data-py-run>Run Python (Ctrl+Enter)</button>
+              <button type="button" class="btn btn-sm" data-py-reset>Reset code</button>
+            </div>
+          </div>
+          <div class="py-workspace">
+            <textarea class="py-editor" spellcheck="false" aria-label="Module 01 Python editor">BUDGET = 45_000   # try changing to 35_000 or 65_000
+
+risks = [
+    {"process": "POS Store Checkout",      "sle": 400_000, "aro": 0.60, "cost": 28_000, "red": 0.60},
+    {"process": "Supplier Invoice Portal", "sle": 210_000, "aro": 0.80, "cost": 14_000, "red": 0.75},
+    {"process": "Online Loyalty & Orders", "sle": 300_000, "aro": 0.45, "cost": 22_000, "red": 0.65},
+]
+
+for r in risks:
+    r["ale"] = r["sle"] * r["aro"]
+    r["avoided"] = r["ale"] * r["red"]
+    r["rosi"] = (r["avoided"] - r["cost"]) / r["cost"]
+
+ranked = sorted(risks, key=lambda x: x["rosi"], reverse=True)
+spent, avoided_total = 0, 0
+for r in ranked:
+    pick = spent + r["cost"] <= BUDGET
+    if pick:
+        spent += r["cost"]
+        avoided_total += r["avoided"]
+    status = "FUND" if pick else "DEFER"
+    print(f"{status:5s} | {r['process']:24s} | ALE=${r['ale']:,.0f} | Cost=${r['cost']:,.0f} | ROSI={r['rosi']:.0%}")
+
+print(f"\nTotal spent: ${spent:,.0f} / ${BUDGET:,.0f} | Expected loss avoided: ${avoided_total:,.0f}/yr")</textarea>
+            <div class="py-console-wrap">
+              <div class="py-console-label">Live Python Console Output</div>
+              <div class="py-console">Click "Run Python" to rank the retail risk register.</div>
+            </div>
+          </div>
+          <div class="py-footer">
+            <span>Zero-setup browser Python; also available in the shared Google Colab notebook.</span>
+            <a href="https://colab.research.google.com/github/chenhaozhou1996/chenhaozhou1996.github.io/blob/main/ai-cyber-course/notebooks/Session1_Secure_AI_Analytics_Lab.ipynb" target="_blank" rel="noopener">Open in Google Colab</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="quiz">
+        <h2>1.5 Self-Check Quiz</h2>
+        <div class="quiz-box" data-quiz="m01">
+          <div class="quiz-head">
+            <h3 style="margin:0;">Check Your Understanding (Module 01)</h3>
+            <span class="quiz-score" data-quiz-score>Not graded yet</span>
+          </div>
+
+          <div class="quiz-q" data-answer="b" data-ok="Business leaders (such as the Controller or VP of Store Operations) own the business risk and formally accept residual risk; IT implements technical controls." data-no="IT builds and operates controls, but business leadership owns the P&L risk and risk-acceptance decision.">
+            <div class="quiz-prompt">1. On a retail risk register, who is the accountable owner for deciding whether to accept residual fraud risk on the Supplier Invoice Portal?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m01q1" value="a"><span>The external software vendor's support technician</span></label>
+              <label class="quiz-opt"><input type="radio" name="m01q1" value="b"><span>The Corporate Controller (the business process owner)</span></label>
+              <label class="quiz-opt"><input type="radio" name="m01q1" value="c"><span>The IT helpdesk shift lead</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="a" data-ok="ALE = SLE × ARO = $200,000 × 0.50 = $100,000/yr. A 60% reduction avoids $60,000/yr; ROSI = ($60,000 - $15,000) / $15,000 = 300%." data-no="Compute ALE = $200,000 × 0.50 = $100,000, loss avoided = $60,000, net savings = $45,000, ROSI = $45,000 / $15,000 = 300%.">
+            <div class="quiz-prompt">2. A process has SLE = $200,000 and ARO = 0.50/yr. A $15,000 control reduces expected loss by 60%. What is the control's ROSI?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m01q2" value="a"><span>300%</span></label>
+              <label class="quiz-opt"><input type="radio" name="m01q2" value="b"><span>60%</span></label>
+              <label class="quiz-opt"><input type="radio" name="m01q2" value="c"><span>400%</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="c" data-ok="Under a $45,000 budget, funding Supplier Invoice Portal ($14k) + POS Checkout ($28k) = $42k stays inside budget and avoids $270,000/yr in expected loss." data-no="Funding Supplier Portal ($14k) + POS ($28k) costs $42k (within $45k) and delivers the highest loss reduction ($270k/yr).">
+            <div class="quiz-prompt">3. Under Harborline's $45,000 budget cap, which pair of controls stays inside budget while avoiding the largest expected annual loss?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m01q3" value="a"><span>POS Checkout + Online Loyalty ($50,000)</span></label>
+              <label class="quiz-opt"><input type="radio" name="m01q3" value="b"><span>Supplier Invoice Portal + Online Loyalty ($36,000)</span></label>
+              <label class="quiz-opt"><input type="radio" name="m01q3" value="c"><span>Supplier Invoice Portal + POS Checkout ($42,000)</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px;">
+            <button type="button" class="btn btn-primary btn-sm" data-quiz-check>Check answers</button>
+            <button type="button" class="btn btn-sm" data-quiz-reset>Reset quiz</button>
+          </div>
+        </div>
+      </section>
+
+      <nav class="lesson-pager" aria-label="Module navigation">
+        <a href="index.html" class="pager-card">
+          <span class="pager-dir">Back to Syllabus</span>
+          <span class="pager-title">Course Home &amp; All 12 Modules</span>
+        </a>
+        <a href="m02.html" class="pager-card">
+          <span class="pager-dir">Next Module</span>
+          <span class="pager-title">Module 02: Identity &amp; Employee Lifecycle</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Cybersecurity Governance, Risk &amp; AI Controls for Business · Module 01</span>
+    <span><a href="index.html">Course Home</a> · <a href="../teaching.html">Teaching Portfolio</a></span>
+  </div>
+</footer>
+
+<script src="js/py_bridge.js"></script>
+<script src="js/course-core.js"></script>
+<script src="js/course-labs.js"></script>
+</body>
+</html>

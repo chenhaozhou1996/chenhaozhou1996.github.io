@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 03: Database Security &amp; Role-Based Access | Chenhao Zhou</title>
+  <meta name="description" content="Flagship Module 03 of Cybersecurity Governance, Risk and AI Controls for Business: regional order SQL reporting, clinical RBAC care-continuity matrix, SQL injection X-ray, live browser SQLite lab, and AI-generated SQL audit.">
+  <meta name="theme-color" content="#16324f">
+  <link rel="icon" href="../images/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/course.css">
+</head>
+<body data-module="m03">
+
+<nav class="topnav" aria-label="Site navigation">
+  <div class="topnav-inner">
+    <a href="../index.html" class="topnav-brand">
+      <img src="../images/profile.jpg" alt="Chenhao Zhou">
+      <span>Chenhao Zhou<small>Teaching &amp; Open Courseware</small></span>
+    </a>
+    <div class="topnav-links">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../teaching.html" class="active">Teaching</a>
+      <a href="../professional.html">Professional</a>
+      <a href="../cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <div class="course-crumb">
+      <a href="index.html">Cybersecurity Governance &amp; AI Controls</a>
+      <span class="sep">/</span>
+      <strong>Module 03 of 12: Database Security &amp; Role-Based Access</strong>
+    </div>
+    <div class="course-bar-right">
+      <div class="course-bar-progress">
+        <span data-progress-pct>0%</span>
+        <div class="mini-track"><div class="mini-fill" data-progress-fill></div></div>
+      </div>
+      <div class="bar-nav">
+        <a href="m02.html" class="bar-btn">Prev: Module 02</a>
+        <a href="m04.html" class="bar-btn">Next: Module 04</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lms-shell">
+  <aside class="course-rail" aria-label="Module navigation">
+    <div class="rail-card">
+      <div class="rail-title"><span>Course Progress</span><span data-progress-pct>0%</span></div>
+      <div class="progress-summary"><span data-progress-text>0 of 12 modules completed</span></div>
+      <div class="progress-track"><div class="progress-fill" data-progress-fill></div></div>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">12 Course Modules</div>
+      <ul class="rail-modules">
+        <li><a href="m01.html"><span class="mod-dot" data-mod-dot="m01">1</span><span>Governance &amp; Business Risk</span></a></li>
+        <li><a href="m02.html"><span class="mod-dot" data-mod-dot="m02">2</span><span>Identity &amp; Employee Lifecycle</span></a></li>
+        <li><a href="m03.html" class="current"><span class="mod-dot" data-mod-dot="m03">3</span><span>Database Security &amp; RBAC</span></a></li>
+        <li><a href="m04.html"><span class="mod-dot" data-mod-dot="m04">4</span><span>Networks &amp; Service Maps</span></a></li>
+        <li><a href="m05.html"><span class="mod-dot" data-mod-dot="m05">5</span><span>Cloud, APIs &amp; Third Parties</span></a></li>
+        <li><a href="m06.html"><span class="mod-dot" data-mod-dot="m06">6</span><span>Monitoring &amp; Audit Evidence</span></a></li>
+        <li><a href="m07.html"><span class="mod-dot" data-mod-dot="m07">7</span><span>Incident &amp; Continuity</span></a></li>
+        <li><a href="m08.html"><span class="mod-dot" data-mod-dot="m08">8</span><span>Enterprise GenAI Governance</span></a></li>
+        <li><a href="assurance.html#m09"><span class="mod-dot" data-mod-dot="m09">9</span><span>Privacy &amp; Data Stewardship</span></a></li>
+        <li><a href="assurance.html#m10"><span class="mod-dot" data-mod-dot="m10">10</span><span>Control Testing (SOC 2)</span></a></li>
+        <li><a href="assurance.html#m11"><span class="mod-dot" data-mod-dot="m11">11</span><span>Security Economics &amp; Contracts</span></a></li>
+        <li><a href="assurance.html#m12"><span class="mod-dot" data-mod-dot="m12">12</span><span>Board Decision Capstone</span></a></li>
+      </ul>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">In This Lesson</div>
+      <ul class="rail-toc">
+        <li><a href="#objectives">Learning Objectives</a></li>
+        <li><a href="#rbac">3.1 Least Privilege &amp; Clinical Care</a></li>
+        <li><a href="#rbac-lab">3.2 Clinical RBAC Designer</a></li>
+        <li><a href="#sim">3.3 SQL Injection 4-Layer X-Ray</a></li>
+        <li><a href="#python-lab">3.4 Live Browser SQLite Lab</a></li>
+        <li><a href="#ai-clinic">3.5 Auditing AI-Generated SQL</a></li>
+        <li><a href="#quiz">3.6 Self-Check Quiz</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main-col">
+    <article class="sheet">
+      <header class="lesson-header">
+        <div class="lesson-kicker">Module 03 · Flagship Deep Unit · Order Reporting &amp; Clinical Operations</div>
+        <h1>Database Security &amp; Role-Based Access</h1>
+        <p class="lesson-subtitle">Build a regional order summary with SQL, decide which patient fields each clinical and billing role genuinely needs so care proceeds without exposing raw SSNs, and defend database queries against SQL injection and unsafe AI-generated code.</p>
+        <div class="lesson-meta-bar">
+          <span>Study &amp; lab time: 60 min</span>
+          <span>Live Stack: Browser SQLite + Python + Colab</span>
+          <span>Bridges: Database Management &amp; Healthcare Operations</span>
+        </div>
+      </header>
+
+      <section class="lesson-section" id="objectives">
+        <div class="callout objectives">
+          <div class="callout-title">Learning Objectives</div>
+          <ol>
+            <li>Design <strong>Role-Based Access Control (RBAC)</strong> views that satisfy HIPAA's minimum-necessary rule without blocking front-desk check-in or clinical care.</li>
+            <li>Write a clean SQL aggregation for regional order reporting using masked views rather than raw production tables.</li>
+            <li>Trace exactly why gluing user input into raw SQL creates <strong>SQL injection</strong>, and fix it with <strong>parameterized queries (<code>?</code>)</strong>.</li>
+            <li>Audit AI-generated Python/SQL snippets before deploying them in business analytics pipelines.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="rbac">
+        <h2>3.1 Class Notes: Balancing Least Privilege with Operational Continuity</h2>
+        <p>In real organizations—hospitals, banks, and logistics hubs—database security is never as simple as "lock everyone out." If a triage nurse cannot see patient allergies, care stops. Conversely, if a front-desk check-in clerk or billing analyst queries the raw <code>patients</code> table directly, one mistyped query or compromised login exposes thousands of unmasked Social Security Numbers.</p>
+        <p>Business database governance solves this tension with two layers working together:</p>
+        <ul>
+          <li><strong>Role-Based Access Control (RBAC) + Masked SQL Views:</strong> Permissions are assigned to <em>roles</em> (Clerk, Triage Nurse, Billing Analyst), never ad hoc to individuals. Each role reads a dedicated SQL <code>VIEW</code> exposing only the exact columns required for its workflow (e.g., <code>XXX-XX-2841</code> instead of full SSN).</li>
+          <li><strong>Parameterized Queries (<code>?</code>):</strong> Even a narrow view can be abused if a web form concatenates user input directly into SQL text. Parameter binding guarantees that user text (such as <code>Alice' OR '1'='1</code>) is treated strictly as harmless data, never executable SQL logic.</li>
+        </ul>
+
+        <div class="callout case-study">
+          <div class="callout-title">Why This Matters: Heartland Payment Systems &amp; TalkTalk</div>
+          <p>SQL injection combined with over-privileged database accounts enabled some of the largest customer breaches in commercial history—including 130+ million payment cards at Heartland Payment Systems and 157,000 customer records at TalkTalk. In both cases, database roles held broader read rights than the web interface ever needed, and user inputs were not parameterized.</p>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="rbac-lab">
+        <h2>3.2 Interactive Simulation A: Clinical Role-Based Access &amp; Care-Continuity Matrix</h2>
+        <p>Select a hospital role below, check ONLY the database fields that role needs to complete its job, and click <strong>Test Care Continuity &amp; Privacy Audit</strong>. Your policy passes only when <em>care/operations proceed smoothly</em> AND <em>zero unnecessary PHI or raw SSNs are exposed</em>.</p>
+
+        <div class="activity-card" id="clinical-rbac-lab">
+          <div class="activity-body">
+            <div class="ctrl-group" style="max-width:380px; margin-bottom:14px;">
+              <label class="ctrl-label" for="clin-role">Select Hospital / Operations Role</label>
+              <select id="clin-role" class="select-input">
+                <option value="clerk">Front-Desk Check-In Clerk</option>
+                <option value="nurse">Outpatient Triage Nurse</option>
+                <option value="analyst">Regional Billing &amp; Operations Analyst</option>
+              </select>
+            </div>
+            <p id="clin-role-task" style="font-weight:500; color:var(--navy-deep); margin-bottom:14px;"></p>
+
+            <div class="compare-grid" style="margin-bottom:16px;">
+              <label class="toggle-card"><input type="checkbox" id="fld-name" checked><span><span class="toggle-title">Patient Name</span><span class="toggle-desc">Identifies the patient across check-in and care.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="fld-appt" checked><span><span class="toggle-title">Appointment Slot</span><span class="toggle-desc">Visit time, clinic wing, and check-in status.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="fld-clinical"><span><span class="toggle-title">Allergies &amp; Clinical Care Notes</span><span class="toggle-desc">Protected clinical chart needed for medical triage.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="fld-balance" checked><span><span class="toggle-title">Billing Balance</span><span class="toggle-desc">Copay &amp; account receivable balance.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="fld-ssn_mask" checked><span><span class="toggle-title">Masked SSN (XXX-XX-2841)</span><span class="toggle-desc">Last 4 digits only for identity verification &amp; reconciliation.</span></span></label>
+              <label class="toggle-card"><input type="checkbox" id="fld-ssn_full"><span><span class="toggle-title">Full Raw SSN (000-11-2841)</span><span class="toggle-desc">High-risk PII — restricted strictly to regulatory tax/claims feeds.</span></span></label>
+            </div>
+
+            <div class="btn-row" style="margin-bottom:12px;">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-clin-test">Test Care Continuity &amp; Privacy Audit</button>
+            </div>
+            <div id="clin-test-out" class="callout hidden"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="sim">
+        <h2>3.3 Interactive Simulation B: SQL Injection &amp; Masked-View 4-Layer X-Ray</h2>
+        <p>First click <strong>Attack: Alice' OR '1'='1</strong> with both defenses unchecked and click <strong>Run Database Query</strong> to watch the entire patient table leak. Then turn on <strong>Parameterized SQL (?)</strong> and <strong>RBAC Masked View</strong> and run it again.</p>
+
+        <div class="studio-box">
+          <div class="studio-head">
+            <h3>Clinical Portal Query X-Ray</h3>
+            <span>Watch user input flow across Portal &rarr; Query Engine &rarr; RBAC &rarr; Database</span>
+          </div>
+          <div class="studio-body">
+            <div class="studio-split">
+              <div class="ctrl-stack">
+                <div class="ctrl-group">
+                  <label class="ctrl-label" for="sqli-input">Patient Search Input</label>
+                  <div class="btn-row">
+                    <button type="button" class="btn btn-sm" id="btn-sqli-normal">Normal: Alice</button>
+                    <button type="button" class="btn btn-danger btn-sm" id="btn-sqli-evil">Attack: Alice' OR '1'='1</button>
+                  </div>
+                  <input type="text" id="sqli-input" class="text-input mono" value="Alice' OR '1'='1">
+                </div>
+
+                <label class="toggle-card">
+                  <input type="checkbox" id="sqli-param">
+                  <span><span class="toggle-title">Parameterized Query (?)</span><span class="toggle-desc">Quarantines user text as literal data rather than SQL logic.</span></span>
+                </label>
+
+                <label class="toggle-card">
+                  <input type="checkbox" id="sqli-rbac">
+                  <span><span class="toggle-title">RBAC Masked View (clinical_masked_view)</span><span class="toggle-desc">Hides full SSNs; exposes only XXX-XX-2841.</span></span>
+                </label>
+
+                <div class="btn-row">
+                  <button type="button" class="btn btn-teal btn-sm" id="btn-sqli-run">Run Database Query</button>
+                </div>
+              </div>
+
+              <div style="display:grid; gap:12px;">
+                <div class="stage-card">
+                  <div class="stage-toolbar">
+                    <span>4-Layer Query Flow</span>
+                    <div class="stage-btns">
+                      <button type="button" class="stage-btn" id="btn-sqli-step">Step</button>
+                      <button type="button" class="stage-btn" id="btn-sqli-reset">Reset</button>
+                    </div>
+                  </div>
+                  <canvas id="sqli-canvas" class="stage-canvas" data-w="780" data-h="268" aria-label="SQL injection and RBAC 4-layer diagram"></canvas>
+                </div>
+
+                <div>
+                  <div class="ctrl-label" style="margin-bottom:6px;"><span>Assembled SQL Executed on Server</span></div>
+                  <div class="sql-preview" id="sqli-sql-box"></div>
+                </div>
+
+                <div>
+                  <div class="ctrl-label" style="margin-bottom:6px;"><span>Database Rows Returned</span><span class="ctrl-val" id="sqli-rows-status">Ready</span></div>
+                  <div class="data-table-wrap" style="margin:0;">
+                    <table class="live-result-table">
+                      <thead><tr><th>Name</th><th>SSN Column</th><th>Clinic</th><th>Balance</th></tr></thead>
+                      <tbody id="sqli-rows-body"></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="python-lab">
+        <h2>3.4 Live Browser SQLite Lab: Regional Order Summary &amp; Clinical RBAC</h2>
+        <p>This live in-memory <code>sqlite3</code> database runs right inside your browser. Part 1 computes a <strong>regional order summary</strong> using SQL <code>GROUP BY</code>. Part 2 tests a clinical lookup against <code>Alice' OR '1'='1</code>. Run it first as-is to witness the leak, then flip <code>USE_PARAMETERIZED_SQL = True</code> and re-run.</p>
+
+        <div class="py-lab" data-py-lab="clinical_sql">
+          <div class="py-header">
+            <div class="py-header-left">
+              <h3>Lab 03 Live SQLite: Order Summary + Clinical RBAC View</h3>
+              <span class="engine-badge" data-py-badge>Starting Python engine...</span>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-teal btn-sm" data-py-run>Run SQL &amp; Python (Ctrl+Enter)</button>
+              <button type="button" class="btn btn-sm" data-py-reset>Reset code</button>
+            </div>
+          </div>
+          <div class="py-workspace">
+            <textarea class="py-editor" spellcheck="false" aria-label="Module 03 SQLite editor">import sqlite3
+
+USE_PARAMETERIZED_SQL = False               # flip to True and re-run!
+USER_INPUT = "Alice' OR '1'='1"
+
+db = sqlite3.connect(":memory:")
+db.executescript("""
+  CREATE TABLE orders(region TEXT, amount REAL);
+  INSERT INTO orders VALUES ('East',24500),('East',18300),('Midwest',19000),('Midwest',12500);
+
+  CREATE TABLE patients(name TEXT, ssn TEXT, clinic TEXT, balance REAL);
+  INSERT INTO patients VALUES
+    ('Alice','000-11-2841','East',120),
+    ('Bob',  '000-44-9032','Midwest',450),
+    ('Cara', '000-78-5190','East',980);
+
+  CREATE VIEW clinical_masked_view AS
+    SELECT name, 'XXX-XX-' || substr(ssn,-4) AS ssn_mask, clinic, balance
+    FROM patients;
+""")
+
+print("--- 1. Regional Order Summary ---")
+for row in db.execute("SELECT region, COUNT(*), SUM(amount) FROM orders GROUP BY region"):
+    print(f"  {row[0]:8s} | {row[1]} orders | ${row[2]:,.0f}")
+
+print("\n--- 2. Clinical Patient Lookup ---")
+if USE_PARAMETERIZED_SQL:
+    rows = db.execute("SELECT * FROM clinical_masked_view WHERE name = ?", (USER_INPUT,)).fetchall()
+else:
+    rows = db.execute(f"SELECT * FROM patients WHERE name = '{USER_INPUT}'").fetchall()
+print(f"Rows returned: {len(rows)} -> {rows}")</textarea>
+            <div class="py-console-wrap">
+              <div class="py-console-label">Live SQLite + Python Output</div>
+              <div class="py-console">Click "Run SQL &amp; Python" to execute real SQLite in your browser.</div>
+            </div>
+          </div>
+          <div class="py-footer">
+            <span>Companion tracks: <em>Foundation</em> (flip flag), <em>Core</em> (add nurse view), <em>Extension</em> (test custom SQL payloads).</span>
+            <a href="https://colab.research.google.com/github/chenhaozhou1996/chenhaozhou1996.github.io/blob/main/ai-cyber-course/notebooks/Session1_Secure_AI_Analytics_Lab.ipynb" target="_blank" rel="noopener">Open in Google Colab</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="ai-clinic">
+        <h2>3.5 Prompt Engineering Clinic: Auditing AI-Generated SQL</h2>
+        <p>Business analysts routinely ask Generative AI assistants to draft Python/SQL lookups. Without security constraints in the prompt—and human verification afterward—LLMs frequently produce clean-looking code containing critical f-string SQL injection bugs:</p>
+
+        <div class="compare-grid">
+          <div class="compare-panel unsafe">
+            <h4>Unchecked Prompt (Produces Vulnerable Code)</h4>
+            <p style="font-size:13px;"><em>Prompt:</em> "Write a quick Python SQLite query to look up a patient's billing row by name."</p>
+            <pre>sql = f"SELECT * FROM patients WHERE name = '{name}'"
+rows = db.execute(sql).fetchall()</pre>
+            <p style="font-size:13px; margin:0;"><strong>Audit Failures:</strong> (1) Uses <code>SELECT *</code> exposing raw SSNs; (2) uses f-string interpolation enabling SQL injection.</p>
+          </div>
+          <div class="compare-panel safe">
+            <h4>Security-Hardened Prompt + Human Verification</h4>
+            <p style="font-size:13px;"><em>Prompt:</em> "Query <code>clinical_masked_view</code> (no raw SSNs) using parameterized SQL placeholders (<code>?</code>) and return only name, ssn_mask, balance."</p>
+            <pre>sql = "SELECT name, ssn_mask, balance FROM clinical_masked_view WHERE name = ?"
+rows = db.execute(sql, (name,)).fetchall()</pre>
+            <p style="font-size:13px; margin:0;"><strong>Verified Controls:</strong> Least-privilege view + bound parameter tuple.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="quiz">
+        <h2>3.6 Self-Check Quiz</h2>
+        <div class="quiz-box" data-quiz="m03">
+          <div class="quiz-head">
+            <h3 style="margin:0;">Check Your Understanding (Module 03)</h3>
+            <span class="quiz-score" data-quiz-score>Not graded yet</span>
+          </div>
+
+          <div class="quiz-q" data-answer="b" data-ok="A triage nurse needs patient identity, appointment slot, and clinical allergies/care notes—NOT full SSN or billing balances." data-no="Under least privilege and HIPAA minimum-necessary rules, clinical nurses need allergies/care notes, not billing balances or full SSNs.">
+            <div class="quiz-prompt">1. Under RBAC least privilege, which field set should an Outpatient Triage Nurse's database view include?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m03q1" value="a"><span>All columns in <code>patients</code> including full SSN and billing balances</span></label>
+              <label class="quiz-opt"><input type="radio" name="m03q1" value="b"><span>Patient name, appointment slot, and allergies/clinical care notes only</span></label>
+              <label class="quiz-opt"><input type="radio" name="m03q1" value="c"><span>Billing balance only (hiding allergies)</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="c" data-ok="Parameterized placeholders (?) separate executable SQL commands from user-supplied text, neutralizing quotes and OR '1'='1." data-no="Only parameterized queries cleanly separate SQL syntax from user data.">
+            <div class="quiz-prompt">2. What is the primary coding control that prevents SQL injection in a web search box?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m03q2" value="a"><span>Renaming the table from <code>patients</code> to <code>tbl_p2</code></span></label>
+              <label class="quiz-opt"><input type="radio" name="m03q2" value="b"><span>Using Python f-strings inside uppercase SQL</span></label>
+              <label class="quiz-opt"><input type="radio" name="m03q2" value="c"><span>Using parameterized queries (<code>?</code>) with bound parameters</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="a" data-ok="Defense in depth: parameterized SQL stops query manipulation, and a masked RBAC view ensures raw SSNs are never exposed even if an authorized query runs." data-no="Both controls serve distinct layers: parameterized SQL blocks injection, while a masked view restricts sensitive columns.">
+            <div class="quiz-prompt">3. Why does the clinical portal combine BOTH a masked view AND parameterized SQL?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m03q3" value="a"><span>Masked views enforce column least privilege, while parameterized SQL blocks query logic manipulation</span></label>
+              <label class="quiz-opt"><input type="radio" name="m03q3" value="b"><span>SQLite refuses to run <code>GROUP BY</code> without both</span></label>
+              <label class="quiz-opt"><input type="radio" name="m03q3" value="c"><span>Masked views automatically replace MFA on employee logins</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px;">
+            <button type="button" class="btn btn-primary btn-sm" data-quiz-check>Check answers</button>
+            <button type="button" class="btn btn-sm" data-quiz-reset>Reset quiz</button>
+          </div>
+        </div>
+      </section>
+
+      <nav class="lesson-pager" aria-label="Module navigation">
+        <a href="m02.html" class="pager-card">
+          <span class="pager-dir">Previous Module</span>
+          <span class="pager-title">Module 02: Identity &amp; Employee Lifecycle</span>
+        </a>
+        <a href="m04.html" class="pager-card">
+          <span class="pager-dir">Next Module</span>
+          <span class="pager-title">Module 04: Networks &amp; Service Dependencies</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Cybersecurity Governance, Risk &amp; AI Controls for Business · Module 03</span>
+    <span><a href="index.html">Course Home</a> · <a href="../teaching.html">Teaching Portfolio</a></span>
+  </div>
+</footer>
+
+<script src="js/py_bridge.js"></script>
+<script src="js/course-core.js"></script>
+<script src="js/course-labs.js"></script>
+</body>
+</html>

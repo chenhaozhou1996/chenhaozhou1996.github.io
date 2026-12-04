@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 06: Monitoring &amp; Audit Evidence | Chenhao Zhou</title>
+  <meta name="description" content="Module 06 of Cybersecurity Governance, Risk and AI Controls for Business: ERP and payroll log triage, control exceptions, what audit evidence proves and cannot prove.">
+  <meta name="theme-color" content="#16324f">
+  <link rel="icon" href="../images/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/course.css">
+</head>
+<body data-module="m06">
+
+<nav class="topnav" aria-label="Site navigation">
+  <div class="topnav-inner">
+    <a href="../index.html" class="topnav-brand">
+      <img src="../images/profile.jpg" alt="Chenhao Zhou">
+      <span>Chenhao Zhou<small>Teaching &amp; Open Courseware</small></span>
+    </a>
+    <div class="topnav-links">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../teaching.html" class="active">Teaching</a>
+      <a href="../professional.html">Professional</a>
+      <a href="../cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <div class="course-crumb">
+      <a href="index.html">Cybersecurity Governance &amp; AI Controls</a>
+      <span class="sep">/</span>
+      <strong>Module 06 of 12: Monitoring &amp; Audit Evidence</strong>
+    </div>
+    <div class="course-bar-right">
+      <div class="course-bar-progress">
+        <span data-progress-pct>0%</span>
+        <div class="mini-track"><div class="mini-fill" data-progress-fill></div></div>
+      </div>
+      <div class="bar-nav">
+        <a href="m05.html" class="bar-btn">Prev: Module 05</a>
+        <a href="m07.html" class="bar-btn">Next: Module 07</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lms-shell">
+  <aside class="course-rail" aria-label="Module navigation">
+    <div class="rail-card">
+      <div class="rail-title"><span>Course Progress</span><span data-progress-pct>0%</span></div>
+      <div class="progress-summary"><span data-progress-text>0 of 12 modules completed</span></div>
+      <div class="progress-track"><div class="progress-fill" data-progress-fill></div></div>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">12 Course Modules</div>
+      <ul class="rail-modules">
+        <li><a href="m01.html"><span class="mod-dot" data-mod-dot="m01">1</span><span>Governance &amp; Business Risk</span></a></li>
+        <li><a href="m02.html"><span class="mod-dot" data-mod-dot="m02">2</span><span>Identity &amp; Employee Lifecycle</span></a></li>
+        <li><a href="m03.html"><span class="mod-dot" data-mod-dot="m03">3</span><span>Database Security &amp; RBAC</span></a></li>
+        <li><a href="m04.html"><span class="mod-dot" data-mod-dot="m04">4</span><span>Networks &amp; Service Maps</span></a></li>
+        <li><a href="m05.html"><span class="mod-dot" data-mod-dot="m05">5</span><span>Cloud, APIs &amp; Third Parties</span></a></li>
+        <li><a href="m06.html" class="current"><span class="mod-dot" data-mod-dot="m06">6</span><span>Monitoring &amp; Audit Evidence</span></a></li>
+        <li><a href="m07.html"><span class="mod-dot" data-mod-dot="m07">7</span><span>Incident &amp; Continuity</span></a></li>
+        <li><a href="m08.html"><span class="mod-dot" data-mod-dot="m08">8</span><span>Enterprise GenAI Governance</span></a></li>
+        <li><a href="assurance.html#m09"><span class="mod-dot" data-mod-dot="m09">9</span><span>Privacy &amp; Data Stewardship</span></a></li>
+        <li><a href="assurance.html#m10"><span class="mod-dot" data-mod-dot="m10">10</span><span>Control Testing (SOC 2)</span></a></li>
+        <li><a href="assurance.html#m11"><span class="mod-dot" data-mod-dot="m11">11</span><span>Security Economics &amp; Contracts</span></a></li>
+        <li><a href="assurance.html#m12"><span class="mod-dot" data-mod-dot="m12">12</span><span>Board Decision Capstone</span></a></li>
+      </ul>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">In This Lesson</div>
+      <ul class="rail-toc">
+        <li><a href="#objectives">Learning Objectives</a></li>
+        <li><a href="#evidence">6.1 What Audit Evidence Supports</a></li>
+        <li><a href="#sim">6.2 Interactive ERP Log Audit Lab</a></li>
+        <li><a href="#quiz">6.3 Self-Check Quiz</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main-col">
+    <article class="sheet">
+      <header class="lesson-header">
+        <div class="lesson-kicker">Module 06 · Operations · Billing &amp; ERP Audit Logs</div>
+        <h1>Monitoring &amp; Audit Evidence</h1>
+        <p class="lesson-subtitle">A written security policy is only an intention until logs verify it worked in practice. Inspect real ERP access events, spot policy exceptions, and state accurately what audit evidence proves—and cannot prove.</p>
+        <div class="lesson-meta-bar">
+          <span>Study &amp; lab time: 40 min</span>
+          <span>Core skill: Control Verification &amp; Evidence Limits</span>
+        </div>
+      </header>
+
+      <section class="lesson-section" id="objectives">
+        <div class="callout objectives">
+          <div class="callout-title">Learning Objectives</div>
+          <ol>
+            <li>Distinguish <strong>preventive controls</strong> (MFA, RBAC views) from <strong>detective controls</strong> (access logs, exception alerts).</li>
+            <li>Triage an ERP/payroll log sample to separate routine operations from terminated-account exports and Separation-of-Duties violations.</li>
+            <li>Explain clearly to executives what a clean audit sample supports—and why absence of alerts does not prove zero breaches.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="evidence">
+        <h2>6.1 Class Notes: Policy vs. Evidence</h2>
+        <p>When a board or external auditor asks, "Did our access controls actually work last quarter?", showing a signed PDF policy is insufficient. Auditors inspect <strong>immutable audit logs</strong>—timestamped records of who signed in, whether MFA fired, which records were exported, and who approved sensitive changes.</p>
+        <div class="callout concept">
+          <div class="callout-title">Key Discipline: State Evidence Limits Honestly</div>
+          <p>Good business analysts never overclaim. A 25-item access-review sample with zero exceptions provides <em>reasonable assurance</em> that the reviewed control operated across the sampled scope—it does <strong>not</strong> guarantee that unmonitored shadow spreadsheets or unlogged local devices are breach-free.</p>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="sim">
+        <h2>6.2 Interactive Lab: ERP &amp; Payroll Access Log Analyzer</h2>
+        <p>Inspect the five logged enterprise events below. Check the boxes next to the <strong>two entries that represent genuine control exceptions</strong>, then click <strong>Submit Audit Finding</strong>.</p>
+
+        <div class="activity-card" id="audit-log-lab">
+          <div class="activity-body">
+            <div class="data-table-wrap" style="margin-top:0;">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Flag</th><th>Timestamp</th><th>User / Service</th><th>Action Logged</th><th>Authentication</th></tr>
+                </thead>
+                <tbody id="audit-tbody"></tbody>
+              </table>
+            </div>
+            <div class="btn-row" style="margin-bottom:12px;">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-audit-check">Submit Audit Finding</button>
+            </div>
+            <div id="audit-out" class="callout hidden"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="quiz">
+        <h2>6.3 Self-Check Quiz</h2>
+        <div class="quiz-box" data-quiz="m06">
+          <div class="quiz-head">
+            <h3 style="margin:0;">Check Your Understanding (Module 06)</h3>
+            <span class="quiz-score" data-quiz-score>Not graded yet</span>
+          </div>
+
+          <div class="quiz-q" data-answer="b" data-ok="Logs are detective controls that verify whether preventive controls (offboarding, MFA, SoD) actually operated as designed." data-no="A signed policy states intent; immutable logs provide detective evidence of whether the control actually ran.">
+            <div class="quiz-prompt">1. Why do auditors inspect ERP access logs instead of relying solely on a company's written IT policy?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m06q1" value="a"><span>Because written policies are legally invalid</span></label>
+              <label class="quiz-opt"><input type="radio" name="m06q1" value="b"><span>Logs provide objective evidence of whether preventive controls actually operated in practice</span></label>
+              <label class="quiz-opt"><input type="radio" name="m06q1" value="c"><span>Logs prevent employees from typing wrong passwords</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="c" data-ok="Honest assurance reports define the exact scope tested and avoid claiming absolute zero-breach certainty outside logged systems." data-no="Clean log samples provide reasonable assurance within scope—not an absolute guarantee outside monitored systems.">
+            <div class="quiz-prompt">2. A quarterly review of ERP billing logs finds zero unauthorized wire approvals. How should you summarize this finding to the Audit Committee?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m06q2" value="a"><span>"The entire company is 100% immune to cyberattack."</span></label>
+              <label class="quiz-opt"><input type="radio" name="m06q2" value="b"><span>"No employee ever pasted data into a public chatbot."</span></label>
+              <label class="quiz-opt"><input type="radio" name="m06q2" value="c"><span>"Sampled ERP billing logs support that dual wire approval operated effectively within scope."</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px;">
+            <button type="button" class="btn btn-primary btn-sm" data-quiz-check>Check answers</button>
+            <button type="button" class="btn btn-sm" data-quiz-reset>Reset quiz</button>
+          </div>
+        </div>
+      </section>
+
+      <nav class="lesson-pager" aria-label="Module navigation">
+        <a href="m05.html" class="pager-card">
+          <span class="pager-dir">Previous Module</span>
+          <span class="pager-title">Module 05: Cloud, APIs &amp; Third Parties</span>
+        </a>
+        <a href="m07.html" class="pager-card">
+          <span class="pager-dir">Next Module</span>
+          <span class="pager-title">Module 07: Incident &amp; Continuity</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Cybersecurity Governance, Risk &amp; AI Controls for Business · Module 06</span>
+    <span><a href="index.html">Course Home</a> · <a href="../teaching.html">Teaching Portfolio</a></span>
+  </div>
+</footer>
+
+<script src="js/course-core.js"></script>
+<script src="js/course-labs.js"></script>
+</body>
+</html>

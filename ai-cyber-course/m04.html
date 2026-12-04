@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 04: Networks &amp; Service Dependencies | Chenhao Zhou</title>
+  <meta name="description" content="Module 04 of Cybersecurity Governance, Risk and AI Controls for Business: distribution operations service dependency mapping, network segmentation policy simulator, and quiz.">
+  <meta name="theme-color" content="#16324f">
+  <link rel="icon" href="../images/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/course.css">
+</head>
+<body data-module="m04">
+
+<nav class="topnav" aria-label="Site navigation">
+  <div class="topnav-inner">
+    <a href="../index.html" class="topnav-brand">
+      <img src="../images/profile.jpg" alt="Chenhao Zhou">
+      <span>Chenhao Zhou<small>Teaching &amp; Open Courseware</small></span>
+    </a>
+    <div class="topnav-links">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../teaching.html" class="active">Teaching</a>
+      <a href="../professional.html">Professional</a>
+      <a href="../cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <div class="course-crumb">
+      <a href="index.html">Cybersecurity Governance &amp; AI Controls</a>
+      <span class="sep">/</span>
+      <strong>Module 04 of 12: Networks &amp; Service Dependencies</strong>
+    </div>
+    <div class="course-bar-right">
+      <div class="course-bar-progress">
+        <span data-progress-pct>0%</span>
+        <div class="mini-track"><div class="mini-fill" data-progress-fill></div></div>
+      </div>
+      <div class="bar-nav">
+        <a href="m03.html" class="bar-btn">Prev: Module 03</a>
+        <a href="m05.html" class="bar-btn">Next: Module 05</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lms-shell">
+  <aside class="course-rail" aria-label="Module navigation">
+    <div class="rail-card">
+      <div class="rail-title"><span>Course Progress</span><span data-progress-pct>0%</span></div>
+      <div class="progress-summary"><span data-progress-text>0 of 12 modules completed</span></div>
+      <div class="progress-track"><div class="progress-fill" data-progress-fill></div></div>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">12 Course Modules</div>
+      <ul class="rail-modules">
+        <li><a href="m01.html"><span class="mod-dot" data-mod-dot="m01">1</span><span>Governance &amp; Business Risk</span></a></li>
+        <li><a href="m02.html"><span class="mod-dot" data-mod-dot="m02">2</span><span>Identity &amp; Employee Lifecycle</span></a></li>
+        <li><a href="m03.html"><span class="mod-dot" data-mod-dot="m03">3</span><span>Database Security &amp; RBAC</span></a></li>
+        <li><a href="m04.html" class="current"><span class="mod-dot" data-mod-dot="m04">4</span><span>Networks &amp; Service Maps</span></a></li>
+        <li><a href="m05.html"><span class="mod-dot" data-mod-dot="m05">5</span><span>Cloud, APIs &amp; Third Parties</span></a></li>
+        <li><a href="m06.html"><span class="mod-dot" data-mod-dot="m06">6</span><span>Monitoring &amp; Audit Evidence</span></a></li>
+        <li><a href="m07.html"><span class="mod-dot" data-mod-dot="m07">7</span><span>Incident &amp; Continuity</span></a></li>
+        <li><a href="m08.html"><span class="mod-dot" data-mod-dot="m08">8</span><span>Enterprise GenAI Governance</span></a></li>
+        <li><a href="assurance.html#m09"><span class="mod-dot" data-mod-dot="m09">9</span><span>Privacy &amp; Data Stewardship</span></a></li>
+        <li><a href="assurance.html#m10"><span class="mod-dot" data-mod-dot="m10">10</span><span>Control Testing (SOC 2)</span></a></li>
+        <li><a href="assurance.html#m11"><span class="mod-dot" data-mod-dot="m11">11</span><span>Security Economics &amp; Contracts</span></a></li>
+        <li><a href="assurance.html#m12"><span class="mod-dot" data-mod-dot="m12">12</span><span>Board Decision Capstone</span></a></li>
+      </ul>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">In This Lesson</div>
+      <ul class="rail-toc">
+        <li><a href="#objectives">Learning Objectives</a></li>
+        <li><a href="#segmentation">4.1 Service Dependencies &amp; Blast Radius</a></li>
+        <li><a href="#case">4.2 Why Flat Networks Turn Small Breaches Massive</a></li>
+        <li><a href="#sim">4.3 Network Policy Simulator</a></li>
+        <li><a href="#quiz">4.4 Self-Check Quiz</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main-col">
+    <article class="sheet">
+      <header class="lesson-header">
+        <div class="lesson-kicker">Module 04 · Foundations · Distribution Operations</div>
+        <h1>Networks &amp; Service Dependencies</h1>
+        <p class="lesson-subtitle">Trace customer orders across a regional distribution and dispatch service. Separate required business connections from incidental vendor and guest paths before approving a network segmentation policy.</p>
+        <div class="lesson-meta-bar">
+          <span>Study &amp; lab time: 45 min</span>
+          <span>Core principle: Segmentation &amp; Blast-Radius Containment</span>
+          <span>Setting: Warehouse &amp; Dispatch Operations</span>
+        </div>
+      </header>
+
+      <section class="lesson-section" id="objectives">
+        <div class="callout objectives">
+          <div class="callout-title">Learning Objectives</div>
+          <ol>
+            <li>Map the <strong>service dependencies</strong> required for an end-to-end business process (Customer Portal &rarr; Order API &rarr; Warehouse Dispatch &rarr; ERP Billing).</li>
+            <li>Distinguish <strong>required operational links</strong> from <strong>incidental legacy paths</strong> (such as HVAC vendor access or warehouse guest Wi-Fi).</li>
+            <li>Design a segmentation policy that keeps daily order fulfillment running while trapping a third-party vendor breach inside a narrow zone.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="segmentation">
+        <h2>4.1 Class Notes: Business Service Maps &amp; Blast Radius</h2>
+        <p>Business managers do not need to write router syntax to govern enterprise networks—they need to own the <strong>Service Dependency Map</strong>. Every application sits in a network zone. On a "flat" corporate network where every zone can talk to every other zone, a single compromised printer, guest laptop, or facility vendor gives an attacker direct reach into dispatch systems, ERP billing, and HR payroll.</p>
+        <p><strong>Network segmentation</strong> applies the logic of ship bulkheads to enterprise IT: divide the business into functional zones and allow <em>only</em> the specific directional connections that an authorized business process requires. Everything else defaults to <strong>Deny</strong>.</p>
+      </section>
+
+      <section class="lesson-section" id="case">
+        <h2>4.2 Real-World Lesson: Target Corporation (2013)</h2>
+        <div class="callout case-study">
+          <div class="callout-title">How an HVAC Vendor Reached 40 Million Payment Cards</div>
+          <p>In the 2013 Target breach, attackers stole credentials from a regional HVAC contractor used for energy monitoring and vendor billing. Because the contractor zone could traverse internal network paths toward store point-of-sale servers, a small third-party compromise escalated into a $200M+ enterprise crisis. Separating facility vendors from core fulfillment and billing networks is a textbook business-governance control.</p>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="sim">
+        <h2>4.3 Interactive Simulator: Distribution Network Policy &amp; Blast-Radius Test</h2>
+        <p>Right now, all six network paths below are open (a flat network). Uncheck the <strong>incidental / risky links</strong> while keeping every <strong>required order-fulfillment path</strong> open, then click <strong>Test Policy &amp; Simulate Vendor Breach</strong> to verify both order continuity and breach containment.</p>
+
+        <div class="studio-box">
+          <div class="studio-head">
+            <h3>Distribution Operations Network Policy Simulator</h3>
+            <span>Keep trucks shipping while trapping an HVAC vendor breach</span>
+          </div>
+          <div class="studio-body">
+            <div class="studio-split">
+              <div class="ctrl-stack">
+                <div class="ctrl-label"><span>Firewall / Segmentation Rules (Allow = Checked)</span></div>
+                <label class="toggle-card"><input type="checkbox" id="rule-web-api" checked><span><span class="toggle-title">Customer Portal &rarr; Order API</span><span class="toggle-desc">Transfers online customer orders into validation.</span></span></label>
+                <label class="toggle-card"><input type="checkbox" id="rule-api-disp" checked><span><span class="toggle-title">Order API &rarr; Warehouse Dispatch</span><span class="toggle-desc">Sends approved orders to warehouse pick/pack &amp; trucks.</span></span></label>
+                <label class="toggle-card"><input type="checkbox" id="rule-disp-erp" checked><span><span class="toggle-title">Warehouse Dispatch &rarr; ERP Billing</span><span class="toggle-desc">Triggers customer invoicing upon shipment scan.</span></span></label>
+                <label class="toggle-card"><input type="checkbox" id="rule-hvac-disp" checked><span><span class="toggle-title">HVAC Vendor Portal &rarr; Warehouse Dispatch</span><span class="toggle-desc">Legacy flat route left open after building installation.</span></span></label>
+                <label class="toggle-card"><input type="checkbox" id="rule-guest-erp" checked><span><span class="toggle-title">Warehouse Guest Wi-Fi &rarr; ERP Billing</span><span class="toggle-desc">Shared visitor VLAN reaching internal finance servers.</span></span></label>
+                <label class="toggle-card"><input type="checkbox" id="rule-disp-hr" checked><span><span class="toggle-title">Warehouse Dispatch &rarr; HR Payroll DB</span><span class="toggle-desc">Incidental route; dispatch never computes salaries.</span></span></label>
+
+                <div class="btn-row">
+                  <button type="button" class="btn btn-primary btn-sm" id="btn-net-test">Test Policy &amp; Simulate Breach</button>
+                  <button type="button" class="btn btn-sm" id="btn-net-reset">Reset Flat Network</button>
+                </div>
+              </div>
+
+              <div style="display:grid; gap:12px;">
+                <div class="stage-card">
+                  <div class="stage-toolbar"><span>Distribution Center Service Dependency Map</span></div>
+                  <canvas id="net-canvas" class="stage-canvas" data-w="780" data-h="322" aria-label="Distribution network segmentation simulator"></canvas>
+                </div>
+                <div id="net-eval-out" class="callout hidden" style="margin:0;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="quiz">
+        <h2>4.4 Self-Check Quiz</h2>
+        <div class="quiz-box" data-quiz="m04">
+          <div class="quiz-head">
+            <h3 style="margin:0;">Check Your Understanding (Module 04)</h3>
+            <span class="quiz-score" data-quiz-score>Not graded yet</span>
+          </div>
+
+          <div class="quiz-q" data-answer="b" data-ok="Mapping required business dependencies first ensures security teams do not accidentally break order fulfillment or billing while closing lateral attack paths." data-no="Without knowing which connections support live operations, blocking traffic blindly risks halting shipments.">
+            <div class="quiz-prompt">1. Why must operations managers build a Service Dependency Map before approving a firewall segmentation policy?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m04q1" value="a"><span>To increase Wi-Fi speed for visiting truck drivers</span></label>
+              <label class="quiz-opt"><input type="radio" name="m04q1" value="b"><span>To keep required order-to-billing paths open while blocking incidental lateral paths</span></label>
+              <label class="quiz-opt"><input type="radio" name="m04q1" value="c"><span>To replace database passwords with network names</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="c" data-ok="Segmentation limits the blast radius so a compromised facility vendor cannot pivot into dispatch, billing, or HR payroll." data-no="Segmentation does not stop the vendor itself from being phished; it stops the attacker from pivoting into core business zones.">
+            <div class="quiz-prompt">2. What is the primary business benefit of isolating the HVAC Vendor Portal from Warehouse Dispatch and ERP Billing?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m04q2" value="a"><span>It guarantees the HVAC vendor will never click a phishing link</span></label>
+              <label class="quiz-opt"><input type="radio" name="m04q2" value="b"><span>It eliminates the need for employee MFA</span></label>
+              <label class="quiz-opt"><input type="radio" name="m04q2" value="c"><span>It contains the blast radius if the vendor's account is compromised</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px;">
+            <button type="button" class="btn btn-primary btn-sm" data-quiz-check>Check answers</button>
+            <button type="button" class="btn btn-sm" data-quiz-reset>Reset quiz</button>
+          </div>
+        </div>
+      </section>
+
+      <nav class="lesson-pager" aria-label="Module navigation">
+        <a href="m03.html" class="pager-card">
+          <span class="pager-dir">Previous Module</span>
+          <span class="pager-title">Module 03: Database Security &amp; RBAC</span>
+        </a>
+        <a href="m05.html" class="pager-card">
+          <span class="pager-dir">Next Module</span>
+          <span class="pager-title">Module 05: Cloud, APIs &amp; Third Parties</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Cybersecurity Governance, Risk &amp; AI Controls for Business · Module 04</span>
+    <span><a href="index.html">Course Home</a> · <a href="../teaching.html">Teaching Portfolio</a></span>
+  </div>
+</footer>
+
+<script src="js/course-core.js"></script>
+<script src="js/course-labs.js"></script>
+</body>
+</html>

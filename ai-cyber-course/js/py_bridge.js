@@ -1,10 +1,10 @@
-/* Shared CPython runtime (Pyodide / WebAssembly) for the whole Studio.
-   Downloaded once; Tab 1 (Guardian Agent brain) and Tab 2 (Python & SQL lab) both use it. */
-window.StudioPyBridge = (function () {
+/* Shared CPython WebAssembly bridge (Pyodide) for live browser labs.
+   Boots only on pages that contain a [data-py-lab] widget. */
+window.CoursePyBridge = (function () {
   'use strict';
   const SRC = 'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js';
   let py = null;
-  let state = 'loading';
+  let state = 'idle';
   const readyCbs = [];
   const failCbs = [];
 
@@ -15,14 +15,20 @@ window.StudioPyBridge = (function () {
   }
 
   function boot() {
+    if (state !== 'idle') return;
+    state = 'loading';
     const s = document.createElement('script');
     s.src = SRC;
     s.async = true;
     s.onload = function () {
+      if (typeof window.loadPyodide !== 'function') {
+        fail(new Error('loadPyodide unavailable'));
+        return;
+      }
       window.loadPyodide()
         .then(function (p) {
           py = p;
-          return p.loadPackage(['sqlite3']).catch(function () { /* sqlite3 optional for Tab 1 */ });
+          return p.loadPackage(['sqlite3']).catch(function () {});
         })
         .then(function () {
           state = 'ready';
@@ -42,4 +48,3 @@ window.StudioPyBridge = (function () {
     boot: boot
   };
 })();
-window.StudioPyBridge.boot();

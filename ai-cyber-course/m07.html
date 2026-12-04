@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 07: Incident Response &amp; Business Continuity | Chenhao Zhou</title>
+  <meta name="description" content="Module 07 of Cybersecurity Governance, Risk and AI Controls for Business: ransomware business continuity, RTO/RPO recovery economics, offline 3-2-1 backups, and NIST CSF 2.0.">
+  <meta name="theme-color" content="#16324f">
+  <link rel="icon" href="../images/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/course.css">
+</head>
+<body data-module="m07">
+
+<nav class="topnav" aria-label="Site navigation">
+  <div class="topnav-inner">
+    <a href="../index.html" class="topnav-brand">
+      <img src="../images/profile.jpg" alt="Chenhao Zhou">
+      <span>Chenhao Zhou<small>Teaching &amp; Open Courseware</small></span>
+    </a>
+    <div class="topnav-links">
+      <a href="../index.html">Home</a>
+      <a href="../research.html">Research</a>
+      <a href="../teaching.html" class="active">Teaching</a>
+      <a href="../professional.html">Professional</a>
+      <a href="../cv.html">CV</a>
+    </div>
+  </div>
+</nav>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <div class="course-crumb">
+      <a href="index.html">Cybersecurity Governance &amp; AI Controls</a>
+      <span class="sep">/</span>
+      <strong>Module 07 of 12: Incident Response &amp; Business Continuity</strong>
+    </div>
+    <div class="course-bar-right">
+      <div class="course-bar-progress">
+        <span data-progress-pct>0%</span>
+        <div class="mini-track"><div class="mini-fill" data-progress-fill></div></div>
+      </div>
+      <div class="bar-nav">
+        <a href="m06.html" class="bar-btn">Prev: Module 06</a>
+        <a href="m08.html" class="bar-btn">Next: Module 08</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="lms-shell">
+  <aside class="course-rail" aria-label="Module navigation">
+    <div class="rail-card">
+      <div class="rail-title"><span>Course Progress</span><span data-progress-pct>0%</span></div>
+      <div class="progress-summary"><span data-progress-text>0 of 12 modules completed</span></div>
+      <div class="progress-track"><div class="progress-fill" data-progress-fill></div></div>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">12 Course Modules</div>
+      <ul class="rail-modules">
+        <li><a href="m01.html"><span class="mod-dot" data-mod-dot="m01">1</span><span>Governance &amp; Business Risk</span></a></li>
+        <li><a href="m02.html"><span class="mod-dot" data-mod-dot="m02">2</span><span>Identity &amp; Employee Lifecycle</span></a></li>
+        <li><a href="m03.html"><span class="mod-dot" data-mod-dot="m03">3</span><span>Database Security &amp; RBAC</span></a></li>
+        <li><a href="m04.html"><span class="mod-dot" data-mod-dot="m04">4</span><span>Networks &amp; Service Maps</span></a></li>
+        <li><a href="m05.html"><span class="mod-dot" data-mod-dot="m05">5</span><span>Cloud, APIs &amp; Third Parties</span></a></li>
+        <li><a href="m06.html"><span class="mod-dot" data-mod-dot="m06">6</span><span>Monitoring &amp; Audit Evidence</span></a></li>
+        <li><a href="m07.html" class="current"><span class="mod-dot" data-mod-dot="m07">7</span><span>Incident &amp; Continuity</span></a></li>
+        <li><a href="m08.html"><span class="mod-dot" data-mod-dot="m08">8</span><span>Enterprise GenAI Governance</span></a></li>
+        <li><a href="assurance.html#m09"><span class="mod-dot" data-mod-dot="m09">9</span><span>Privacy &amp; Data Stewardship</span></a></li>
+        <li><a href="assurance.html#m10"><span class="mod-dot" data-mod-dot="m10">10</span><span>Control Testing (SOC 2)</span></a></li>
+        <li><a href="assurance.html#m11"><span class="mod-dot" data-mod-dot="m11">11</span><span>Security Economics &amp; Contracts</span></a></li>
+        <li><a href="assurance.html#m12"><span class="mod-dot" data-mod-dot="m12">12</span><span>Board Decision Capstone</span></a></li>
+      </ul>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-title">In This Lesson</div>
+      <ul class="rail-toc">
+        <li><a href="#objectives">Learning Objectives</a></li>
+        <li><a href="#rto">7.1 RTO, RPO &amp; Offline 3-2-1 Backups</a></li>
+        <li><a href="#sim">7.2 Continuity &amp; Recovery Simulator</a></li>
+        <li><a href="#quiz">7.3 Self-Check Quiz</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main-col">
+    <article class="sheet">
+      <header class="lesson-header">
+        <div class="lesson-kicker">Module 07 · Operations · Healthcare &amp; Regional Logistics</div>
+        <h1>Incident Response &amp; Business Continuity</h1>
+        <p class="lesson-subtitle">When ransomware hits hospital billing or a distribution hub, leadership must balance rapid containment against operational continuity—guided by pre-set RTO/RPO targets and tested offline 3-2-1 backups.</p>
+        <div class="lesson-meta-bar">
+          <span>Study &amp; lab time: 40 min</span>
+          <span>Framework: NIST CSF 2.0 (Respond &amp; Recover)</span>
+          <span>Case: Change Healthcare (2024)</span>
+        </div>
+      </header>
+
+      <section class="lesson-section" id="objectives">
+        <div class="callout objectives">
+          <div class="callout-title">Learning Objectives</div>
+          <ol>
+            <li>Define <strong>Recovery Time Objective (RTO)</strong> and <strong>Recovery Point Objective (RPO)</strong> as business tolerance metrics rather than IT guesses.</li>
+            <li>Explain why attackers target online backups first and why the <strong>offline/immutable 3-2-1 backup rule</strong> eliminates ransom leverage.</li>
+            <li>Quantify how quarterly restore drills reduce total business-interruption outage cost.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="rto">
+        <h2>7.1 Class Notes: RTO, RPO &amp; the Change Healthcare Lesson</h2>
+        <p>Under <strong>NIST CSF 2.0</strong>, mature firms assume an incident will eventually happen and prepare two operational metrics with business unit leaders in advance:</p>
+        <ul>
+          <li><strong>RTO (Recovery Time Objective):</strong> Maximum acceptable downtime before business interruption becomes severe (e.g., 6 hours for hospital claims clearing or warehouse dispatch).</li>
+          <li><strong>RPO (Recovery Point Objective):</strong> Maximum acceptable window of lost transactions since the last clean backup (e.g., 4 hours vs. 7 days).</li>
+          <li><strong>3-2-1 Immutable Backup Rule:</strong> Maintain <strong>3</strong> copies of critical data on <strong>2</strong> different media, with at least <strong>1</strong> copy offline or cryptographically immutable so ransomware cannot encrypt the backup itself.</li>
+        </ul>
+
+        <div class="callout case-study">
+          <div class="callout-title">Real-World Case: Change Healthcare Ransomware (2024)</div>
+          <p>In February 2024, a ransomware attack on Change Healthcare disrupted electronic claims processing across U.S. hospitals and pharmacies for weeks, straining cash flow at thousands of independent practices and costing parent UnitedHealth Group well over $2 billion in response and business interruption. Continuity planning—including fallback billing channels and tested clean restores—is a survival discipline.</p>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="sim">
+        <h2>7.2 Interactive Tool: Ransomware Continuity &amp; Outage Cost Simulator</h2>
+        <p>Compare how backup architecture and restore drills change outage duration (RTO), transaction loss (RPO), and total business interruption cost during a ransomware incident.</p>
+
+        <div class="studio-box" id="continuity-lab">
+          <div class="studio-head">
+            <h3>Business Continuity &amp; RTO/RPO Economics Simulator</h3>
+            <span>Test offline 3-2-1 backups and quarterly recovery drills</span>
+          </div>
+          <div class="studio-body">
+            <div class="studio-split">
+              <div class="ctrl-stack">
+                <div class="ctrl-group">
+                  <div class="ctrl-label"><label for="cont-loss">Hourly Business Interruption Loss</label><span class="ctrl-val" id="cont-loss-val">$18,000 / hr</span></div>
+                  <input type="range" id="cont-loss" min="5000" max="50000" step="1000" value="18000">
+                </div>
+
+                <div class="ctrl-group">
+                  <label class="ctrl-label" for="cont-backup">Backup Architecture</label>
+                  <select id="cont-backup" class="select-input">
+                    <option value="online_only">Online Network-Attached Backups Only (High Risk)</option>
+                    <option value="offline_weekly">Weekly Offline Cold Backups</option>
+                    <option value="immutable_321" selected>Immutable 3-2-1 Backups (4-Hour Snapshots)</option>
+                  </select>
+                </div>
+
+                <label class="toggle-card">
+                  <input type="checkbox" id="cont-drill" checked>
+                  <span><span class="toggle-title">Quarterly Tabletop &amp; Restore Drills</span><span class="toggle-desc">Verifies runbooks and cuts recovery time by &gt;50%.</span></span>
+                </label>
+              </div>
+
+              <div style="display:grid; gap:14px;">
+                <div class="kpi-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));">
+                  <div class="kpi-box"><div class="k-lbl">Expected RTO (Downtime)</div><div class="k-num" id="c-kpi-rto">6 hrs</div></div>
+                  <div class="kpi-box"><div class="k-lbl">Expected RPO (Data Loss)</div><div class="k-num" id="c-kpi-rpo" style="font-size:14.5px;">&lt; 4 hours</div></div>
+                  <div class="kpi-box"><div class="k-lbl">Outage Interruption Cost</div><div class="k-num good" id="c-kpi-cost">$108,000</div></div>
+                </div>
+                <div class="callout concept" style="margin:0;">
+                  <div class="callout-title">Executive Continuity Assessment</div>
+                  <p id="cont-brief"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="quiz">
+        <h2>7.3 Self-Check Quiz</h2>
+        <div class="quiz-box" data-quiz="m07">
+          <div class="quiz-head">
+            <h3 style="margin:0;">Check Your Understanding (Module 07)</h3>
+            <span class="quiz-score" data-quiz-score>Not graded yet</span>
+          </div>
+
+          <div class="quiz-q" data-answer="a" data-ok="RPO measures how much recent transaction data the business can afford to lose since the last clean backup snapshot." data-no="RTO is maximum acceptable downtime; RPO is maximum acceptable data-loss window.">
+            <div class="quiz-prompt">1. A regional hospital states it can never lose more than 4 hours of clinical billing records in an outage. Which metric is this?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m07q1" value="a"><span>Recovery Point Objective (RPO)</span></label>
+              <label class="quiz-opt"><input type="radio" name="m07q1" value="b"><span>Recovery Time Objective (RTO)</span></label>
+              <label class="quiz-opt"><input type="radio" name="m07q1" value="c"><span>Return on Security Investment (ROSI)</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="quiz-q" data-answer="c" data-ok="Modern ransomware scans mounted network shares to encrypt online backups first; offline/immutable copies survive." data-no="If backups stay writable on the same corporate network, ransomware encrypts them alongside production servers.">
+            <div class="quiz-prompt">2. Why must at least one backup copy in the 3-2-1 rule be offline or immutable?</div>
+            <div class="quiz-options">
+              <label class="quiz-opt"><input type="radio" name="m07q2" value="a"><span>Because online cloud disks are too slow to read</span></label>
+              <label class="quiz-opt"><input type="radio" name="m07q2" value="b"><span>To avoid paying for employee MFA</span></label>
+              <label class="quiz-opt"><input type="radio" name="m07q2" value="c"><span>Because ransomware deliberately encrypts connected online backups to force ransom payment</span></label>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+
+          <div class="btn-row" style="margin-top:16px;">
+            <button type="button" class="btn btn-primary btn-sm" data-quiz-check>Check answers</button>
+            <button type="button" class="btn btn-sm" data-quiz-reset>Reset quiz</button>
+          </div>
+        </div>
+      </section>
+
+      <nav class="lesson-pager" aria-label="Module navigation">
+        <a href="m06.html" class="pager-card">
+          <span class="pager-dir">Previous Module</span>
+          <span class="pager-title">Module 06: Monitoring &amp; Audit Evidence</span>
+        </a>
+        <a href="m08.html" class="pager-card">
+          <span class="pager-dir">Next Module</span>
+          <span class="pager-title">Module 08: Enterprise GenAI Governance</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Cybersecurity Governance, Risk &amp; AI Controls for Business · Module 07</span>
+    <span><a href="index.html">Course Home</a> · <a href="../teaching.html">Teaching Portfolio</a></span>
+  </div>
+</footer>
+
+<script src="js/course-core.js"></script>
+<script src="js/course-labs.js"></script>
+</body>
+</html>
