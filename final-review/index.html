@@ -14,10 +14,10 @@ aside button span:first-child{font-variant-numeric:tabular-nums;color:#65747a}as
 #mode{margin:13px 0}label{display:inline-flex;align-items:center;gap:8px}input{width:18px;height:18px}#continue{display:block;margin-top:8px}
 [hidden],#continue[hidden]{display:none!important}footer{margin-top:22px;font-size:14px;color:#56646a}
 @media(max-width:790px){.layout{grid-template-columns:1fr}main{padding-top:16px}aside button{width:auto;display:inline-flex;margin:0 12px 0 0}}
-</style></head><body><main><header><small>Chenhao Zhou · Rutgers Business School</small><h1>Demand Planning &amp; Fulfillment</h1><p><strong>Exam coverage.</strong> The topics emphasized in our review will be tested. Other material covered in class may also appear. The exam may use different situations, numbers, or wording.</p></header>
+</style><style>.film-sound{display:flex;align-items:center;gap:.5rem .85rem;flex-wrap:wrap;margin:.6rem 0}.film-sound button,.voice-gap button{font:inherit;font-weight:650;color:#fff;background:#19564f;border:1px solid #19564f;border-radius:4px;padding:.42rem .8rem;cursor:pointer}.film-sound a,.voice-gap{font-size:.92rem}.voice-gap[hidden]{display:none!important}.voice-gap{color:#32423d;background:#f4f1e8;border-left:3px solid #ac863d;padding:.5rem .75rem}.voice-gap button{margin-left:.35rem}.sound-status:empty{display:none}</style></head><body><main><header><small>Chenhao Zhou · Rutgers Business School</small><h1>Demand Planning &amp; Fulfillment</h1><p><strong>Exam coverage.</strong> The topics emphasized in our review will be tested. Other material covered in class may also appear. The exam may use different situations, numbers, or wording.</p></header>
 <nav aria-label="Choose a video"><button data-film="review">Final exam review · 30 min</button><button data-film="oral">Oral method choice · 15 min</button><a id="drawLink" href="Industry_Draw.html" style="padding:7px 13px;color:#184c67">Practice industries &amp; company draw</a></nav>
 <div class="layout"><section><video id="v" controls playsinline preload="metadata"></video>
-<div id="mode"><label><input id="teacher" type="checkbox"> Pause after each of the two drawn questions</label>
+<div class="film-sound"><button type="button" data-sound-for="v">Play with sound</button><a id="v-mp3" href="review-narration.mp3">Narration only (MP3)</a><a id="v-mp4" href="01_Two_Session_Final_Review.mp4">Original MP4</a></div><p class="voice-gap" id="v-quiet-note" hidden>Quiet time for your answer. The instructor speaks again at <b data-next-voice></b>. <button type="button" data-skip-for="v">Skip the quiet time</button></p><p class="sound-status" role="status" id="v-sound-status"></p><div id="mode"><label><input id="teacher" type="checkbox"> Pause after each of the two drawn questions</label>
 <button id="continue" hidden></button></div></section><aside><h2>Chapters</h2><div id="chapters"></div></aside></div>
 <footer>English captions are available in the player. For the oral, name an industry, draw one of its three companies, and explain which forecasting method fits.</footer></main>
 <script>
@@ -30,7 +30,16 @@ function select(key){
   document.querySelectorAll('[data-film]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.film===key)));
   document.getElementById('mode').hidden=key!=='oral';const f=films[key];
   v.replaceChildren();if(url)URL.revokeObjectURL(url);
-  v.src=f.file;v.setAttribute('aria-label',f.title);let track=document.createElement('track');
+  v.removeAttribute('src');v.dataset.soundFilm=key;
+  const hosted=location.protocol==='https:' && ['www.chenhaozhou.me','chenhaozhou.me'].includes(location.hostname);
+  function addSource(file,mime){const source=document.createElement('source');source.src=file;source.type=mime;v.append(source);}
+  if(hosted)addSource(key+'.webm','video/webm; codecs="vp8, opus"');
+  addSource(f.file,'video/mp4');
+  const narration=document.getElementById('v-mp3');narration.href=(hosted?'':'https://www.chenhaozhou.me/final-review/')+key+'-narration.mp3';
+  narration.textContent=hosted?'Narration only (MP3)':'Narration only (online MP3)';
+  document.getElementById('v-mp4').href=f.file;
+  document.getElementById('v-quiet-note').hidden=true;
+  v.setAttribute('aria-label',f.title);let track=document.createElement('track');
   url=URL.createObjectURL(new Blob([f.vtt],{type:'text/vtt'}));track.src=url;track.kind='captions';track.srclang='en';track.label='English';v.append(track);
   const container=document.getElementById('chapters');container.replaceChildren();
   f.chapters.forEach(([start,label])=>{const b=document.createElement('button');b.dataset.t=start;
@@ -58,4 +67,50 @@ function selectFromLink(){
   }
 }
 selectFromLink();window.addEventListener('hashchange',selectFromLink);
+/* All media playback starts with an intentional click. */
+(function () {
+  function mediaFor(el) {return document.getElementById(el.getAttribute('data-sound-for') || el.getAttribute('data-skip-for'));}
+  function oralGap(v) {
+    if(!v || v.dataset.soundFilm!=='oral')return 0;
+    const t=v.currentTime;
+    return t>=211.55 && t<310 ? 310 : t>=331.40 && t<430 ? 430 : 0;
+  }
+  function status(v,message) {
+    const s=document.getElementById(v.id+'-sound-status'); if(s)s.textContent=message;
+  }
+  function update(v) {
+    const n=document.getElementById(v.id+'-quiet-note'); if(!n)return;
+    const next=oralGap(v);n.hidden=!next;
+    if(next){const t=n.querySelector('[data-next-voice]'); if(t)t.textContent=next===310?'5:10':'7:10';}
+  }
+  function start(v) {
+    if(!v)return;
+    v.defaultMuted=false;v.muted=false;
+    if(v.volume===0){try{v.volume=0.7;}catch(_){}}
+    document.querySelectorAll('video').forEach(o=>{if(o!==v&&!o.paused)o.pause()});
+    if(v.ended)v.currentTime=0;
+    const play=v.play(); status(v,'');
+    if(play && play.catch)play.catch(()=>status(v,'Playback did not start. Try the original MP4 or the audio-only link below.'));
+    update(v);
+  }
+  document.addEventListener('play',e=>{if(e.target.tagName==='VIDEO')e.target.dataset.soundPlaying='yes'},true);
+  document.addEventListener('pause',e=>{if(e.target.tagName==='VIDEO'&&!e.target.error)e.target.dataset.soundPlaying='no'},true);
+  document.addEventListener('error',e=>{
+    const v=e.target;
+    if(v.tagName!=='VIDEO'||!v.currentSrc||!v.currentSrc.split('?')[0].endsWith('.webm'))return;
+    const link=document.getElementById(v.id+'-mp4');
+    if(!link||!link.href)return;
+    const t=v.currentTime, resume=v.dataset.soundPlaying==='yes'||v.dataset.soundClicked==='yes';
+    v.src=link.href;
+    v.addEventListener('loadedmetadata',()=>{if(Number.isFinite(t)&&t>0)v.currentTime=t;if(resume)start(v);},{once:true});
+    v.load();
+    status(v,'Switching to the original MP4 for this browser.');
+  },true);
+  document.addEventListener('click',e=>{
+    const skip=e.target.closest('[data-skip-for]');if(skip){const v=mediaFor(skip),t=oralGap(v);if(t){v.currentTime=t;start(v);}return;}
+    const btn=e.target.closest('[data-sound-for]');if(btn){const v=mediaFor(btn);if(v){v.dataset.soundClicked='yes';start(v);}}
+  });
+  for(const type of ['timeupdate','seeked','loadedmetadata','emptied'])document.addEventListener(type,e=>{if(e.target.tagName==='VIDEO')update(e.target);},true);
+})();
+
 </script></body></html>
